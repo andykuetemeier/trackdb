@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Map · trackdb.org</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script defer src="/vendor/open-location-code.js"></script>
+    <script type="module" src="/map.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="site-header-content">
+        <a class="wordmark" href="/">trackdb.org</a>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="/">Directory</a></li>
+            <li><a href="/map" aria-current="page">Map</a></li>
+            <li><a href="/help">Help</a></li>
+            <li><a href="/add">Add</a></li>
+            <li><a href="/edit">Edit</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="page">
+      <h1>Map</h1>
+      <article class="page-content">
+        <div id="map-load-panel" hidden>
+          <p>Select <strong>Load map</strong> to allow Google Maps to load. Google receives your IP address
+            and browser information and may use cookies or similar technologies to provide the map.
+            You can unload it at any time or browse the <a href="/">Directory</a> instead.
+            See our <a href="/privacy#map-privacy">Privacy Policy</a> and the
+            <a href="#map-terms">Map terms of use</a>.</p>
+          <button type="button" id="load-map" aria-controls="track-map">Load map</button>
+        </div>
+        <p id="map-status" role="status" aria-atomic="true" tabindex="-1"></p>
+        <div class="map-controls">
+          <button type="button" id="show-my-location" aria-controls="track-map" hidden>Show my location</button>
+          <p id="location-status" role="status" aria-atomic="true"></p>
+          <div id="radius-controls" hidden>
+            <label>
+              Search radius
+              <select id="search-radius" aria-controls="track-map">
+                <option value="">All distances</option>
+                <option value="5">5 km</option>
+                <option value="10">10 km</option>
+                <option value="25">25 km</option>
+                <option value="50">50 km</option>
+                <option value="100">100 km</option>
+                <option value="200">200 km</option>
+              </select>
+            </label>
+          </div>
+          <button type="button" id="unload-map" aria-controls="track-map" hidden>Unload map</button>
+        </div>
+        <p id="radius-status" role="status" aria-atomic="true"></p>
+        <div id="track-map" role="region" aria-label="RC track map" hidden></div>
+        <p id="marker-status" role="status" aria-atomic="true"></p>
+        <noscript><p>Enable JavaScript to load the map.</p></noscript>
+        <h2 id="map-terms">Map terms of use</h2>
+        <p>trackdb.org includes Google Maps features and content. Their use is subject to the current
+          <a href="https://www.google.com/help/terms_maps/">Google Maps End User Additional Terms of Service</a>
+          and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      </article>
+    </main>
+
+    <footer>
+      <p><strong>trackdb.org</strong> is an open-source, community-maintained directory of RC race tracks,
+        built by <a href="https://andykuetemeier.de">Andy Kütemeier</a>. It’s a strictly non-commercial project,
+        made for the love of racing little cars. The application source code is licensed under
+        <strong>GNU AGPL v3.0 only</strong>. The track database, documentation, editorial content,
+        original graphics, and icons are licensed under <strong>CC BY-NC-SA 4.0</strong>.
+        <a href="https://github.com/andykuetemeier/trackdb">Explore the source on GitHub</a>.</p>
+      <div class="footer-bottom">
+        <p>Got a question or spotted something off track? Drop me a line at
+          <a href="mailto:andykuetemeier@gmail.com">andykuetemeier@gmail.com</a>.</p>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </footer>
+  </body>
+</html>

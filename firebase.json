@@ -1,0 +1,86 @@
+{
+  "hosting": {
+    "public": "public",
+    "headers": [
+      {
+        "regex": "^/((directory|map|help|add|edit|moderation|report|admin|privacy)/?|(index|map|help|add|edit|moderation|report|admin|privacy)\\.html)?$",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "frame-ancestors 'none'"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/directory",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/map",
+        "destination": "/map.html"
+      },
+      {
+        "source": "/help",
+        "destination": "/help.html"
+      },
+      {
+        "source": "/add",
+        "destination": "/add.html"
+      },
+      {
+        "source": "/edit",
+        "destination": "/edit.html"
+      },
+      {
+        "source": "/moderation",
+        "destination": "/moderation.html"
+      },
+      {
+        "source": "/report",
+        "destination": "/report.html"
+      },
+      {
+        "source": "/admin",
+        "destination": "/admin.html"
+      },
+      {
+        "source": "/privacy",
+        "destination": "/privacy.html"
+      }
+    ],
+    "ignore": [
+      "firebase.json",
+      "trackdb-mockup.html",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "hosting": {
+      "port": 5005
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4000
+    },
+    "singleProjectMode": true
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "europe-west3",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

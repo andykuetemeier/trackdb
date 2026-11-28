@@ -1,0 +1,69 @@
+<template id="track-form-template">
+  <form id="track-submission-form" class="submission-form">
+    <p>Fields marked * are required.</p>
+    <fieldset>
+      <legend>Track</legend>
+      <div class="track-fields">
+        <label class="full-width">Track name * <input name="NAME" maxlength="160" required></label>
+        <label>Postal code * <input name="POSTALCODE" maxlength="16" required></label>
+        <label>City * <input name="CITY" maxlength="120" required></label>
+        <label>
+          Plus Code *
+          <input name="PLUSCODE" maxlength="120" aria-describedby="plus-code-help" required>
+          <small id="plus-code-help">Use a full Plus Code to place the track on the map.</small>
+        </label>
+        <label>Street and house number <input name="STREET" maxlength="240"></label>
+        <label>
+          Track type *
+          <select name="TYPE" required>
+            <option value="">Choose a type</option>
+            <option>Onroad</option>
+            <option>Offroad</option>
+          </select>
+        </label>
+        <label>
+          Environment *
+          <select name="ENVIRONMENT" required>
+            <option value="">Choose an environment</option>
+            <option>Indoor</option>
+            <option>Outdoor</option>
+          </select>
+        </label>
+        <label>
+          Surface *
+          <select name="SURFACE" required>
+            <option value="">Choose a surface</option>
+            <option>Asphalt</option>
+            <option>Carpet</option>
+            <option>Artificial turf</option>
+            <option>Clay</option>
+          </select>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact</legend>
+      <div class="track-fields">
+        <label class="full-width">Organisation * <input name="ORGANISATION" maxlength="200" required></label>
+        <label>Public contact email * <input name="MAIL" type="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" maxlength="254" required></label>
+        <label>Website URL <input name="WEB" type="url" maxlength="2048"></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="visually-hidden">Social links</legend>
+      <details>
+        <summary>Social links (optional)</summary>
+        <div class="track-fields">
+          <label>Facebook URL <input name="FACEBOOK" type="url" maxlength="2048"></label>
+          <label>Instagram URL <input name="INSTAGRAM" type="url" maxlength="2048"></label>
+          <label>Threads URL <input name="THREADS" type="url" maxlength="2048"></label>
+          <label>WhatsApp invite URL <input name="WHATSAPP" type="url" maxlength="2048"></label>
+        </div>
+      </details>
+    </fieldset>
+
+    <button type="submit" disabled>Submit for review</button>
+  </form>
+</template>

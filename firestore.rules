@@ -1,0 +1,184 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // tracks/{trackId}: published directory fields only, with UID equal to trackId.
+    // trackOwnership/{trackId}: a private ownerUid tied to a published track.
+    // trackSubmissions/{submissionId}: kind, submittedBy, submittedAt,
+    // proposedTrack (directory fields without UID), status, and trackId for
+    // update proposals or approved create proposals.
+    // trackReports/{reportId}: trackId, reason, optional details, reportedAt, status.
+
+    function isSignedIn() {
+      return request.auth != null
+        && request.auth.token.get(['firebase', 'sign_in_provider'], '') != 'anonymous';
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isModerator() {
+      return isSignedIn() && request.auth.token.get('moderator', false) == true;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.get('admin', false) == true;
+    }
+
+    function trackPath(trackId) {
+      return /databases/$(database)/documents/tracks/$(trackId);
+    }
+
+    function ownershipPath(trackId) {
+      return /databases/$(database)/documents/trackOwnership/$(trackId);
+    }
+
+    function isId(value) {
+      return value is string && value.matches('[A-Za-z0-9_-]{1,128}');
+    }
+
+    function isText(value, maxLength) {
+      return value is string && value.size() <= maxLength
+        && value.matches('(?s).*[^\\s].*');
+    }
+
+    function isContactUrl(value) {
+      return value is string && value.size() <= 2048
+        && value.matches('https?://[^\\s/]+[^\\s]*');
+    }
+
+    function isTrackData(data, published) {
+      let required = [
+        'PLUSCODE', 'POSTALCODE', 'CITY', 'NAME', 'TYPE', 'ENVIRONMENT',
+        'SURFACE', 'ORGANISATION', 'MAIL'
+      ];
+      let optional = ['STREET', 'WEB', 'FACEBOOK', 'INSTAGRAM', 'THREADS', 'WHATSAPP'];
+      let keys = published ? required.concat(['UID']) : required;
+      return data is map
+        && data.keys().hasAll(keys)
+        && data.keys().hasOnly(keys.concat(optional))
+        && isText(data.PLUSCODE, 120)
+        && isText(data.POSTALCODE, 16)
+        && isText(data.CITY, 120)
+        && isText(data.NAME, 160)
+        && data.TYPE in ['Onroad', 'Offroad']
+        && data.ENVIRONMENT in ['Indoor', 'Outdoor']
+        && data.SURFACE in ['Asphalt', 'Carpet', 'Artificial turf', 'Clay']
+        && isText(data.ORGANISATION, 200)
+        && data.MAIL is string && data.MAIL.size() <= 254
+        && data.MAIL.matches('[^\\s@]+@[^\\s@]+\\.[^\\s@]+')
+        && (!('STREET' in data) || isText(data.STREET, 240))
+        && (!('WEB' in data) || isContactUrl(data.WEB))
+        && (!('FACEBOOK' in data) || isContactUrl(data.FACEBOOK))
+        && (!('INSTAGRAM' in data) || isContactUrl(data.INSTAGRAM))
+        && (!('THREADS' in data) || isContactUrl(data.THREADS))
+        && (!('WHATSAPP' in data) || isContactUrl(data.WHATSAPP));
+    }
+
+    function isValidPublishedTrack(data, trackId) {
+      return isId(trackId) && isTrackData(data, true) && data.UID == trackId;
+    }
+
+    function isValidOwnership(data, trackId) {
+      return data.keys().hasOnly(['ownerUid']) && isText(data.ownerUid, 128)
+        && isId(trackId) && existsAfter(trackPath(trackId));
+    }
+
+    function ownsTrack(trackId) {
+      return exists(trackPath(trackId))
+        && isOwner(get(ownershipPath(trackId)).data.ownerUid);
+    }
+
+    function isValidSubmission(data) {
+      let required = ['kind', 'submittedBy', 'submittedAt', 'proposedTrack', 'status'];
+      return data.keys().hasAll(required)
+        && data.keys().hasOnly(required.concat(['trackId']))
+        && data.kind in ['create', 'update']
+        && data.status in ['pending', 'approved', 'rejected']
+        && isText(data.submittedBy, 128)
+        && data.submittedAt is timestamp
+        && isTrackData(data.proposedTrack, false)
+        && (data.kind == 'update' || data.status == 'approved'
+          ? isId(data.get('trackId', ''))
+          : !('trackId' in data));
+    }
+
+    function matchesPublication(data) {
+      let published = getAfter(trackPath(data.trackId)).data;
+      return published.UID == data.trackId
+        && published.diff(data.proposedTrack).affectedKeys().hasOnly(['UID'])
+        && (data.kind == 'update'
+          ? exists(trackPath(data.trackId))
+          : !exists(trackPath(data.trackId))
+            && getAfter(ownershipPath(data.trackId)).data.ownerUid == data.submittedBy);
+    }
+
+    function canResolveSubmission(data) {
+      let changed = data.diff(resource.data).affectedKeys();
+      return resource.data.status == 'pending'
+        && data.status in ['approved', 'rejected']
+        && (resource.data.kind == 'create' && data.status == 'approved'
+          ? changed.hasOnly(['status', 'trackId'])
+          : changed.hasOnly(['status']))
+        && (data.status == 'rejected' || matchesPublication(data));
+    }
+
+    function isValidReport(data) {
+      let required = ['trackId', 'reason', 'reportedAt', 'status'];
+      return data.keys().hasAll(required)
+        && data.keys().hasOnly(required.concat(['details']))
+        && isId(data.trackId)
+        && data.reason in ['incorrect', 'duplicate', 'closed']
+        && data.status in ['pending', 'resolved', 'dismissed']
+        && data.reportedAt is timestamp
+        && (!('details' in data) || isText(data.details, 1500));
+    }
+
+    match /tracks/{trackId} {
+      allow read: if true;
+      allow create, update: if isModerator()
+        && isValidPublishedTrack(request.resource.data, trackId);
+    }
+
+    match /trackOwnership/{trackId} {
+      allow read: if isAdmin() || isModerator() || isOwner(resource.data.ownerUid);
+      // Moderators can grant the initial edit right while publishing a new track.
+      allow create: if (isAdmin() || (isModerator() && !exists(trackPath(trackId))))
+        && isValidOwnership(request.resource.data, trackId);
+      allow update: if isAdmin() && isValidOwnership(request.resource.data, trackId);
+      allow delete: if isAdmin();
+    }
+
+    match /trackSubmissions/{submissionId} {
+      allow read: if isModerator() || isOwner(resource.data.submittedBy);
+      allow create: if isSignedIn()
+        && isValidSubmission(request.resource.data)
+        && isOwner(request.resource.data.submittedBy)
+        && request.resource.data.submittedAt == request.time
+        && request.resource.data.status == 'pending'
+        && (request.resource.data.kind == 'create' || ownsTrack(request.resource.data.trackId));
+      allow update: if isModerator()
+        && isValidSubmission(request.resource.data)
+        && canResolveSubmission(request.resource.data);
+    }
+
+    match /trackReports/{reportId} {
+      allow read: if isModerator();
+      allow create: if isSignedIn()
+        && isValidReport(request.resource.data)
+        && request.resource.data.reportedAt == request.time
+        && request.resource.data.status == 'pending'
+        && exists(trackPath(request.resource.data.trackId));
+      allow update: if isModerator()
+        && isValidReport(request.resource.data)
+        && resource.data.status == 'pending'
+        && request.resource.data.status in ['resolved', 'dismissed']
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

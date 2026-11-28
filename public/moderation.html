@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moderation · trackdb.org</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/moderation.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="site-header-content">
+        <a class="wordmark" href="/">trackdb.org</a>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="/">Directory</a></li>
+            <li><a href="/map">Map</a></li>
+            <li><a href="/help">Help</a></li>
+            <li><a href="/add">Add</a></li>
+            <li><a href="/edit">Edit</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="page">
+      <h1>Moderation</h1>
+      <article class="page-content">
+        <p id="auth-status" role="status" aria-atomic="true"></p>
+
+        <section class="account-panel" aria-label="Sign in" id="signed-out" hidden>
+          <p>Sign in with a moderator account.</p>
+          <form id="email-auth-form">
+            <label>
+              Email address
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Password
+              <input name="password" type="password" autocomplete="current-password" required>
+            </label>
+            <div class="account-actions">
+              <button type="submit" id="email-auth-submit">Sign in</button>
+              <button type="button" id="email-auth-mode" hidden>Create an account</button>
+              <button type="button" id="reset-password">Forgot password?</button>
+            </div>
+          </form>
+          <button type="button" id="google-sign-in">Continue with Google</button>
+        </section>
+
+        <section class="account-panel moderation-panel" aria-label="Moderation" id="signed-in" hidden>
+          <p tabindex="-1">Signed in as <strong id="account-name"></strong>.</p>
+          <button type="button" id="sign-out">Sign out</button>
+          <p id="moderation-status" role="status" aria-atomic="true"></p>
+          <div id="moderation-workspace" hidden>
+            <button type="button" id="refresh-queues">Refresh queues</button>
+            <section aria-labelledby="submissions-title">
+              <h2 id="submissions-title">Track submissions</h2>
+              <ul class="review-list" id="submission-queue"></ul>
+            </section>
+            <section aria-labelledby="reports-title">
+              <h2 id="reports-title">Track reports</h2>
+              <ul class="review-list" id="report-queue"></ul>
+            </section>
+          </div>
+        </section>
+        <noscript><p>Enable JavaScript to sign in.</p></noscript>
+      </article>
+    </main>
+
+    <footer>
+      <p><strong>trackdb.org</strong> is an open-source, community-maintained directory of RC race tracks,
+        built by <a href="https://andykuetemeier.de">Andy Kütemeier</a>. It’s a strictly non-commercial project,
+        made for the love of racing little cars. The application source code is licensed under
+        <strong>GNU AGPL v3.0 only</strong>. The track database, documentation, editorial content,
+        original graphics, and icons are licensed under <strong>CC BY-NC-SA 4.0</strong>.
+        <a href="https://github.com/andykuetemeier/trackdb">Explore the source on GitHub</a>.</p>
+      <div class="footer-bottom">
+        <p>Got a question or spotted something off track? Drop me a line at
+          <a href="mailto:andykuetemeier@gmail.com">andykuetemeier@gmail.com</a>.</p>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </footer>
+  </body>
+</html>

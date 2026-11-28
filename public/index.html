@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A community-maintained directory of RC race tracks.">
+    <title>Directory · trackdb.org</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/tracks.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="site-header-content">
+        <a class="wordmark" href="/">trackdb.org</a>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="/" aria-current="page">Directory</a></li>
+            <li><a href="/map">Map</a></li>
+            <li><a href="/help">Help</a></li>
+            <li><a href="/add">Add</a></li>
+            <li><a href="/edit">Edit</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <h1>Directory</h1>
+      <p class="intro">Community-maintained directory of RC race tracks</p>
+
+      <details class="search" id="search-controls" hidden>
+        <summary>Search and filter</summary>
+        <form id="track-filters" role="search" aria-label="Search racing tracks">
+          <label>
+            Name, city or ZIP code
+            <input type="search" name="query">
+          </label>
+          <div class="filter-fields">
+            <label>
+              Type
+              <select name="TYPE">
+                <option value="">All types</option>
+                <option>Offroad</option>
+                <option>Onroad</option>
+              </select>
+            </label>
+            <label>
+              Environment
+              <select name="ENVIRONMENT">
+                <option value="">All environments</option>
+                <option>Indoor</option>
+                <option>Outdoor</option>
+              </select>
+            </label>
+            <label>
+              Surface
+              <select name="SURFACE">
+                <option value="">All surfaces</option>
+                <option>Asphalt</option>
+                <option>Carpet</option>
+                <option>Artificial turf</option>
+                <option>Clay</option>
+              </select>
+            </label>
+            <button type="reset">Reset</button>
+          </div>
+          <p id="result-count" role="status" aria-atomic="true"></p>
+        </form>
+      </details>
+
+      <p id="directory-status" role="status" aria-atomic="true"></p>
+      <p id="empty-results" hidden>No tracks match your search.</p>
+      <noscript><p>Enable JavaScript to load the directory.</p></noscript>
+    </main>
+
+    <footer>
+      <p><strong>trackdb.org</strong> is an open-source, community-maintained directory of RC race tracks,
+        built by <a href="https://andykuetemeier.de">Andy Kütemeier</a>. It’s a strictly non-commercial project,
+        made for the love of racing little cars. The application source code is licensed under
+        <strong>GNU AGPL v3.0 only</strong>. The track database, documentation, editorial content,
+        original graphics, and icons are licensed under <strong>CC BY-NC-SA 4.0</strong>.
+        <a href="https://github.com/andykuetemeier/trackdb">Explore the source on GitHub</a>.</p>
+      <div class="footer-bottom">
+        <p>Got a question or spotted something off track? Drop me a line at
+          <a href="mailto:andykuetemeier@gmail.com">andykuetemeier@gmail.com</a>.</p>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </footer>
+  </body>
+</html>

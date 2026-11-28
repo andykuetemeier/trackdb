@@ -1,0 +1,44 @@
+<template id="track-template">
+  <article class="track">
+    <h3 data-track-title></h3>
+
+    <h4 class="visually-hidden">Details</h4>
+    <dl class="track-attributes">
+      <div><dt class="visually-hidden">Type</dt><dd data-field="TYPE"></dd></div>
+      <div><dt class="visually-hidden">Environment</dt><dd data-field="ENVIRONMENT"></dd></div>
+      <div><dt class="visually-hidden">Surface</dt><dd data-field="SURFACE"></dd></div>
+    </dl>
+    <dl class="track-location">
+      <dt>Plus Code</dt>
+      <dd data-field="PLUSCODE"></dd>
+    </dl>
+
+    <h4 class="visually-hidden">Contact</h4>
+    <address>
+      <p>
+        <span data-field="ORGANISATION"></span>
+        <span data-field="STREET"></span>
+        <span data-track-locality></span>
+      </p>
+      <dl class="contact-links">
+        <div data-website>
+          <dt>Website</dt>
+          <dd><a data-field="WEB"></a></dd>
+        </div>
+        <div class="email">
+          <dt>Email</dt>
+          <dd><a data-field="MAIL"></a></dd>
+        </div>
+      </dl>
+    </address>
+
+    <h4 class="visually-hidden" data-social-heading>Social</h4>
+    <ul class="social-links" data-social-links>
+      <li><a data-field="FACEBOOK"><span class="visually-hidden">Facebook</span><span aria-hidden="true" class="facebook">f</span></a></li>
+      <li><a data-field="INSTAGRAM"><span class="visually-hidden">Instagram</span><span aria-hidden="true" class="instagram"></span></a></li>
+      <li><a data-field="THREADS"><span class="visually-hidden">Threads</span><span aria-hidden="true">@</span></a></li>
+      <li><a data-field="WHATSAPP"><span class="visually-hidden">WhatsApp</span><span aria-hidden="true" class="whatsapp">☎</span></a></li>
+    </ul>
+    <p class="track-actions"><a data-report-track href="/report">Report a problem</a></p>
+  </article>
+</template>
