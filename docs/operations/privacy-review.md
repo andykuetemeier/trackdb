@@ -1,5 +1,9 @@
 # Privacy review
 
+[Deutsch](privacy-review.de.md)
+
+This historical review preserves release-era observations, controller decisions, and the operating procedure recorded at the time. Verify current practices and provider terms before relying on it for a release. The complete privacy concept remains open.
+
 Phase 5, step 4. Reviewed on 28 November 2026 using the application source,
 the local Firebase emulators, and a fresh WebKit browser session. Production
 provider settings, logs, and contracts require separate verification.
@@ -10,7 +14,7 @@ provider settings, logs, and contracts require separate verification.
 | --- | --- |
 | Hosting and Directory | Firebase Hosting serves the production site. Directory loads the Firebase Web SDK from `www.gstatic.com` and reads published tracks from Firestore. Search and filters run in the browser. Fonts and templates are served with the site. |
 | Public track records | Firestore makes published documents publicly readable. They can include an organisation or individual contact, an email address, a street address, a Plus Code, and external profiles. The Directory shows those details publicly. Website and social links are ordinary links with no embedded widgets. |
-| Sign-in | Firebase Authentication handles email and password, password reset, and optional Google sign-in. The Google sign-in popup opens after the user selects it. Firebase Auth uses its default browser persistence. Firebase documents that Authentication processes data in the United States. |
+| Sign-in | Firebase Authentication handles email and password, password reset, and optional Google sign-in. The Google sign-in popup opens after the user selects it. The original summary named default persistence. The browser sign-in storage section below records the approved session persistence, which is configured in the committed source. Firebase documents that Authentication processes data in the United States. |
 | Contributions and reports | Proposals store the submitter's account UID, timestamp, status, and proposed track details. The submitter and moderators can read the proposal. Ownership records link tracks to user UIDs and are visible to the account holder, admins, and moderators. Reports store the track ID, reason, timestamp, status, and optional free text. The report document contains no reporter UID. Moderators can read reports. |
 | Maps and location | The live site loads the Google Maps JavaScript API after **Load map** at `https://trackdb.org`. **Unload map** reloads the page without the SDK and clears the current page's choice and position. The developer preview loads immediately with a demo key in tab session storage. Browser geolocation starts after **Show my location**, subject to separate browser permission. The app keeps coordinates in page memory and computes distances and radius matches in the browser. It passes the position or derived bounds to the Google Maps SDK to display the area. Map requests may therefore reveal the area being viewed. The app has no Firestore write for visitor coordinates. |
 
@@ -145,7 +149,7 @@ Kaiserring email and exact street wording were confirmed by a club representativ
 
 ## Privacy notice for the first release
 
-The [privacy notice](../public/privacy.html) is prepared for the first release
+The [privacy notice](../../public/privacy.html) is prepared for the first release
 with Directory, contributor accounts, moderation, and the local developer map.
 The draft label was removed in the local release candidate. Match the notice to
 the actual sign-in providers and deployment features during release checks.
@@ -153,8 +157,8 @@ the actual sign-in providers and deployment features during release checks.
 Assess Article 14 if third-party sources are used for future personal track
 contact details.
 
-The live map includes a [map-specific notice](../public/privacy.html#map-privacy)
-and [public terms of use](../public/map.html#map-terms). The notice describes
+The live map includes a [map-specific notice](../../public/privacy.html#map-privacy)
+and [public terms of use](../../public/map.html#map-terms). The notice describes
 consent for loading Maps under Article 6(1)(a) GDPR and Section 25(1) TDDDG where
 consent is required for device storage or access. The optional location action
 uses separate browser permission. A live Chromium test verified that Maps
