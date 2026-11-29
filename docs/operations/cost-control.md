@@ -1,5 +1,9 @@
 # Cost control
 
+[Deutsch](cost-control.de.md)
+
+This historical cost review records the observations, plan limits, and prices available to the reviewer at the time. Verify current billing, quotas, and prices before relying on them for a release.
+
 Phase 5, step 6. Checked on 28 November 2026. A read-only Cloud Billing API
 request returned `billingEnabled: false` for the Firebase project `trackdb-app`.
 The Maps demo key's project, usage, and quotas were outside this check.

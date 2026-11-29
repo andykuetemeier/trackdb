@@ -1,14 +1,27 @@
-# trackdb.org
+# trackdb
+
+[Deutsch](README.de.md)
 
 A community-maintained directory of RC race tracks with an interactive map
 and a search for tracks near you.
 
+## Project documentation
+
+See the [documentation index](docs/README.md), [contribution guide](CONTRIBUTING.md),
+and [repository agent instructions](AGENTS.md). The [decision register](docs/decisions/decision-register.md)
+records approved project decisions.
+
 ## Technical guide
 
-The [technical guide](docs/technical-guide.md) covers the Firebase emulators,
+The [technical guide](docs/development/technical-guide.md) covers the Firebase emulators,
 the local Maps preview, the Firestore model, tests, and release preparation.
 
-## Security checks
+## Historical verification notes
+
+These results describe the earlier repository checks. See the technical guide for
+the historical rollout and the steps for repeating local checks.
+
+### Security checks
 
 - The Firestore Emulator test suite checks public reads, ownership, moderation,
   administrator permissions, and validation of submissions and reports.
@@ -19,7 +32,7 @@ the local Maps preview, the Firestore model, tests, and release preparation.
   Google sign-in passed in WebKit using the Auth Emulator. `npm audit` reported
   no known vulnerabilities.
 
-## Loading performance
+### Loading performance
 
 The map starts the Firestore track query alongside Google Maps initialization.
 The basemap can appear while the tracks are loading. Radius filtering reuses the
@@ -31,12 +44,12 @@ three runs per version. Each successful map load made one Firestore query.
 Directory preloading was tested and removed after it failed to improve directory
 readiness in the local comparison.
 
-## Privacy review
+### Privacy review
 
-The [privacy review](docs/privacy-review.md) records current data flows, local
+The [privacy review](docs/operations/privacy-review.md) records release-era data flows, local
 browser observations, and the decisions pending before public release.
 
-## Accessibility checks
+### Accessibility checks
 
 - The first Tab reveals **Skip to main content**. Enter moves focus past the
   shared navigation. This was verified at 320 CSS pixels on all nine pages.
@@ -67,12 +80,14 @@ Changed files for this step include
 [`public/moderation.js`](public/moderation.js), and
 [`public/admin.js`](public/admin.js).
 
-## Cost control
+### Cost control
 
-The [cost review](docs/cost-control.md) records the verified Firebase billing
-status, usage limits, and how Directory and Map consume their quotas.
+The [cost review](docs/operations/cost-control.md) records the Firebase billing
+status observed during the earlier review, usage limits, and how Directory and Map consume their quotas.
 
 ## Licensing
+
+See the [licensing policy](docs/product/licensing.md) and [license files](LICENSES/README.md).
 
 | Project material | License |
 | --- | --- |

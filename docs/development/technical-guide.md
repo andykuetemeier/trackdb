@@ -1,5 +1,9 @@
 # Technical guide
 
+[Deutsch](technical-guide.de.md)
+
+The local instructions and implementation notes describe the committed repository baseline. The production records below preserve earlier observations and deployment commands.
+
 ## Local development
 
 trackdb is a static Firebase Hosting application built with HTML, CSS, and
@@ -81,19 +85,19 @@ The key lives in tab session storage. Keep it out of the repository. The map
 decodes full Plus Codes locally, shows the full track card in a marker popup,
 and requests browser location after **Show my location** is selected. Distances
 and radius filtering run in the browser. A real Maps API key can incur usage
-even from localhost. [Cost control](cost-control.md)
+even from localhost. [Cost control](../operations/cost-control.md)
 
 ## Application structure
 
 | Path | Responsibility |
 | --- | --- |
-| [`public/index.html`](../public/index.html), [`public/tracks.js`](../public/tracks.js) | `/` and `/directory` show all published track details, grouped by the first two postal-code characters. Search and filters run in the browser. |
-| [`public/map.js`](../public/map.js), [`public/geo-distance.js`](../public/geo-distance.js) | `/map` handles map initialization, markers, popups, location, and distance. |
-| [`public/track-card.html`](../public/track-card.html), [`public/track-card.js`](../public/track-card.js) | Shared track markup and rendering for Directory and Map. The report link opens `/report?track=<UID>`. |
-| [`public/firebase.js`](../public/firebase.js), [`public/track-data.js`](../public/track-data.js) | Firebase Web SDK configuration and the one-time query for published tracks. On the hosted site Firebase serves the config at `/__/firebase/init.json`. |
-| [`public/auth.js`](../public/auth.js), [`public/track-submission.js`](../public/track-submission.js), [`public/report.js`](../public/report.js) | Sign-in, shared Add/Edit form, and track reports. |
-| [`public/moderation.js`](../public/moderation.js), [`public/admin.js`](../public/admin.js) | Review proposals and reports, and separately manage track edit access. |
-| [`firebase.json`](../firebase.json), [`.firebaserc`](../.firebaserc) | Hosting routes and headers, emulator ports, Firestore configuration, and the default Firebase project. |
+| [`public/index.html`](../../public/index.html), [`public/tracks.js`](../../public/tracks.js) | `/` and `/directory` show all published track details, grouped by the first two postal-code characters. Search and filters run in the browser. |
+| [`public/map.js`](../../public/map.js), [`public/geo-distance.js`](../../public/geo-distance.js) | `/map` handles map initialization, markers, popups, location, and distance. |
+| [`public/track-card.html`](../../public/track-card.html), [`public/track-card.js`](../../public/track-card.js) | Shared track markup and rendering for Directory and Map. The report link opens `/report?track=<UID>`. |
+| [`public/firebase.js`](../../public/firebase.js), [`public/track-data.js`](../../public/track-data.js) | Firebase Web SDK configuration and the one-time query for published tracks. On the hosted site Firebase serves the config at `/__/firebase/init.json`. |
+| [`public/auth.js`](../../public/auth.js), [`public/track-submission.js`](../../public/track-submission.js), [`public/report.js`](../../public/report.js) | Sign-in, shared Add/Edit form, and track reports. |
+| [`public/moderation.js`](../../public/moderation.js), [`public/admin.js`](../../public/admin.js) | Review proposals and reports, and separately manage track edit access. |
+| [`firebase.json`](../../firebase.json), [`.firebaserc`](../../.firebaserc) | Hosting routes and headers, emulator ports, Firestore configuration, and the default Firebase project. |
 
 ## Firestore model and access
 
@@ -113,8 +117,8 @@ through a trusted Firebase Admin SDK environment. Refresh the user's token by
 signing out and back in after changing claims. Approving a new track creates
 the published document and initial ownership and updates the proposal in the
 same transaction. The moderation queues use the status and timestamp indexes
-in [`firestore.indexes.json`](../firestore.indexes.json). Access and validation
-are enforced by [`firestore.rules`](../firestore.rules).
+in [`firestore.indexes.json`](../../firestore.indexes.json). Access and validation
+are enforced by [`firestore.rules`](../../firestore.rules).
 [Firebase custom claims](https://firebase.google.com/docs/auth/admin/custom-claims)
 
 ## Verification
@@ -157,7 +161,9 @@ revocation of track edit access. With a demo key, verify marker popups, location
 permission handling, and radius filtering. Try Tab and Enter and a narrow
 viewport for the public pages and forms.
 
-## Release handoff
+## Historical release handoff
+
+The rollout and checks below are historical records. The project and domain match the configured repository baseline, and the live release revision and settings require fresh verification before a deployment. Follow the [production approval and verification requirements](../../AGENTS.md#14-production-infrastructure) before running any production command.
 
 `trackdb-app` is the configured Firebase project and `trackdb.org` is the
 public domain. A read-only release check on 28 November 2026 found the following.
@@ -177,7 +183,7 @@ track records, and first live Hosting version.
 ### Firestore rollout
 
 The previous active rules were backed up under `.firebase/` before deployment.
-The [rules](../firestore.rules) passed all 17 local tests. The command deployed
+The [rules](../../firestore.rules) passed all 17 local tests. The command deployed
 only Firestore rules and indexes to the existing Standard database.
 
 ```sh
@@ -187,7 +193,7 @@ firebase deploy --project trackdb-app --only firestore:rules,firestore:indexes -
 The active rules match the local file. A production query without an account
 can read `tracks`. The three private collections reject guest reads. Cloud
 billing remains disabled. All five composite indexes from
-[`firestore.indexes.json`](../firestore.indexes.json) reached `READY`.
+[`firestore.indexes.json`](../../firestore.indexes.json) reached `READY`.
 [Firebase Firestore index deployment](https://firebase.google.com/docs/firestore/query-data/indexing)
 
 ### Authentication rollout
@@ -223,7 +229,7 @@ Both have full Plus Codes and retain their existing document IDs.
 After approval, the two `tracks` documents were created in one production batch
 with create-only preconditions. A guest query in `trackdb-app` returned exactly
 the two reviewed records with matching data.
-[Track contact sources](privacy-review.md#source-check-for-the-initial-track-records) ·
+[Track contact sources](../operations/privacy-review.md#source-check-for-the-initial-track-records) ·
 [Firestore batched writes](https://firebase.google.com/docs/firestore/manage-data/transactions#batched-writes)
 
 ### Live Hosting release
@@ -231,7 +237,7 @@ the two reviewed records with matching data.
 The first trackdb web release is live at `https://trackdb.org/`. Firebase Hosting
 version `90231b192159c0f7` was deployed from this workspace on 28 November 2026.
 The release excludes the old `trackdb-mockup.html` prototype through
-[`firebase.json`](../firebase.json). The deployed source revision is still
+[`firebase.json`](../../firebase.json). The deployed source revision is still
 local and has no matching GitHub commit.
 
 ```sh
@@ -265,7 +271,7 @@ key from `trackdb-maps` in `public/maps-production.js` as
 by Git and served by Hosting. Visitors can read the deployed browser key, so
 keep its website and API restrictions in place.
 
-See the [privacy review](privacy-review.md) and [cost control review](cost-control.md)
+See the [privacy review](../operations/privacy-review.md) and [cost control review](../operations/cost-control.md)
 before deployment. Firebase Hosting preview channels are accessible by URL and
 use the project's actual backend. The production map does not load on preview URLs.
 [Firebase Hosting preview and release guide](https://firebase.google.com/docs/hosting/test-preview-deploy)
