@@ -4,7 +4,7 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Accepted | 1.1 | 2026-11-30 | English (en), authoritative |
+| Accepted | 1.2 | 2026-11-30 | English (en), authoritative |
 
 ## 1. Project Identity
 
@@ -45,7 +45,7 @@ Proceed through idea, conceptual development, research where needed, specificati
 
 ## 7. Technical Baseline
 
-The committed application uses HTML, CSS, browser JavaScript modules, Firebase Hosting, Firebase Authentication, Cloud Firestore, and Google Maps. Firebase Hosting serves `public/` directly. The repository has no frontend build step. This implementation is the current baseline. The permanent architecture remains open. Obtain approval before introducing frameworks, build systems, or additional infrastructure. [Technical guide](docs/development/technical-guide.md)
+The current implementation uses HTML, CSS, browser JavaScript modules, Firebase Hosting, Firebase Authentication, Cloud Firestore, and Google Maps. Firebase Hosting serves `public/` directly. The repository has no frontend build step. See the [system architecture](docs/architecture/overview.md) for approved decisions and the [technical guide](docs/development/technical-guide.md) for the committed implementation.
 
 ## 8. User Interface and Accessibility
 
@@ -53,7 +53,7 @@ Follow Material Design 3 and approved design specifications. Preserve and improv
 
 ## 9. Internationalization
 
-English is the default application language. German is the second supported application language. Support future additional languages and follow the approved localization architecture once established. [Language policy](docs/governance/language-policy.md)
+English is the default application language. German is the second supported application language. Support future additional languages and follow the approved localization architecture. [Language policy](docs/governance/language-policy.md)
 
 ## 10. Local Development
 
