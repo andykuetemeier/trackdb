@@ -6,6 +6,8 @@ Accepted · 30 November 2026 · Authoritative English version
 
 Each imperative states an approved requirement. “Should”, “prefer” and “target” preserve qualified goals. Implementation, paid services and production releases require separate approval. Detailed acceptance values and measurement conditions remain those in the approved source sections referenced by the traceability matrix pending explicit revision.
 
+The Phase 8 review package is in the project’s Google Drive folder `Projects/trackdb.org/trackdb-phase-8-review/`. Consult `traceability.csv` for source sections, detailed criteria and their requirement IDs. `relocation-register.csv` records the proposed destinations for 212 details, and `consolidation-report.md` explains the mapping and its limitations. The package requires access to the project’s Drive.
+
 ## 8.1 Performance
 
 - **NFR-C01-01** At p75, LCP ≤2.5 s, INP ≤200 ms and CLS ≤0.1.

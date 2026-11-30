@@ -98,4 +98,4 @@ Nutze vorhandene Projektinformationen, bevor du bereits bereitgestellte Angaben 
 
 ## 17. Gesprächsarchivierung
 
-Befolge die genehmigte [Archivierungsrichtlinie](docs/governance/project-instructions.de.md#gesprächsarchivierung) (DEC-0021). Archiviere Projektunterhaltungen bei verfügbarem Zugriff in `Projects/trackdb.org/Conversations/` in Google Drive; überprüfe Speichervorgänge und benenne unvollständige Verläufe oder fehlgeschlagene Synchronisierungen. Archive ersetzen keine genehmigte GitHub-Dokumentation.
+Befolge die genehmigte [Archivierungsrichtlinie](docs/governance/project-instructions.de.md#gesprächsarchivierung) (DEC-0021). Pflege bei verfügbarem Zugriff native Google-Dokumente für Projektunterhaltungen in `Projects/trackdb.org/Conversations/` in Google Drive. Überprüfe Speichervorgänge und benenne unvollständige Verläufe oder fehlgeschlagene Synchronisierungen. Archive ersetzen keine genehmigte GitHub-Dokumentation.

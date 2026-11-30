@@ -4,11 +4,11 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Draft for review | 2.0 | 2026-11-30 | English (en), authoritative |
+| Accepted | 2.0 | 2026-11-30 | English (en), authoritative |
 
 This specification consolidates all 233 functional requirements from the approved conversation “04 · Requirements”. Its 16 groups were approved individually in §7.4–7.19, the eight clarifications in §7.20, and consolidation in §7.21. Page references refer to the project archive of that conversation. The subsequent owner confirmation applies the default status filter to the initial nearby results.
 
-Requirements are Accepted. This revision is submitted for review, and the acceptance scenarios are specifications for later verification. Individual implementation status remains unverified against the current release. Historical issue links cover their original scope. Dependency links identify functional relationships, including shared contracts that may be mutual. They do not prescribe implementation order.
+The requirements and this consolidated revision are accepted. The acceptance scenarios specify how to verify the implementation later. Individual implementation status remains unverified against the current release. Historical issue links cover their original scope. Dependency links identify functional relationships, including shared contracts that may be mutual. They do not prescribe implementation order.
 
 The track directory and its management and information functions are the core product. [External integrations](#external-integrations) and the [social network](#social-network) describe prospective extensions and require separate implementation approval. [Decision register](../decisions/decision-register.md)
 

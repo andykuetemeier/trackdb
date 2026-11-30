@@ -98,4 +98,4 @@ Use existing project information before asking for details already provided. Bas
 
 ## 17. Conversation archiving
 
-Follow the approved [conversation archiving policy](docs/governance/project-instructions.md#conversation-archiving) (DEC-0021). Archive project conversations in `Projects/trackdb.org/Conversations/` in Google Drive where access permits; verify writes and disclose incomplete histories or failed synchronization. Do not substitute archives for approved GitHub documentation.
+Follow the approved [conversation archiving policy](docs/governance/project-instructions.md#conversation-archiving) (DEC-0021). Maintain native Google Docs for project conversations in `Projects/trackdb.org/Conversations/` in Google Drive where access permits. Verify writes and disclose incomplete histories or failed synchronization. Do not substitute archives for approved GitHub documentation.
