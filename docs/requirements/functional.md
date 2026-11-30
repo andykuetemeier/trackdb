@@ -217,7 +217,7 @@ Provide a public RC track directory without requiring an account. Display publis
 **Acceptance criterion** With a published record and an unapproved submission in the same area, verify that a guest sees only the published record. Verify that international records are representable independently of the rollout phase.
 
 **Dependencies** [FR-0020](#fr-0020), [FR-0021](#fr-0021), [FR-0071](#fr-0071), [FR-0155](#fr-0155)  
-**Related decisions** [DEC-0021](../decisions/decision-register.md#dec-0021), [DEC-0022](../decisions/decision-register.md#dec-0022)  
+**Related decisions** [DEC-0033](../decisions/decision-register.md#dec-0033), [DEC-0022](../decisions/decision-register.md#dec-0022)  
 **Related issues** [#1](https://github.com/andykuetemeier/trackdb/issues/1), [#3](https://github.com/andykuetemeier/trackdb/issues/3)  
 **Implementation status** Current status unverified.
 
@@ -3401,7 +3401,7 @@ Allow integrations for mapping, geocoding, authentication, notifications, timing
 **Acceptance criterion** For each proposed service, verify it has a documented category and a separately evaluated scope before activation.
 
 **Dependencies** [FR-0147](#fr-0147), [FR-0197](#fr-0197), [FR-0199](#fr-0199), [FR-0200](#fr-0200)  
-**Related decisions** [DEC-0021](../decisions/decision-register.md#dec-0021), [DEC-0031](../decisions/decision-register.md#dec-0031)  
+**Related decisions** [DEC-0033](../decisions/decision-register.md#dec-0033), [DEC-0031](../decisions/decision-register.md#dec-0031)  
 **Related issues** —  
 **Implementation status** Current status unverified.
 
@@ -3711,7 +3711,7 @@ Keep the directory independent from the social network. Searching, reading, subm
 **Acceptance criterion** With no driver profile and the network unavailable, verify a guest can read and search and an otherwise authorized account can contribute and request rights.
 
 **Dependencies** [FR-0010](#fr-0010), [FR-0068](#fr-0068), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101)  
-**Related decisions** [DEC-0021](../decisions/decision-register.md#dec-0021), [DEC-0032](../decisions/decision-register.md#dec-0032)  
+**Related decisions** [DEC-0033](../decisions/decision-register.md#dec-0033), [DEC-0032](../decisions/decision-register.md#dec-0032)  
 **Related issues** —  
 **Implementation status** Current status unverified.
 
@@ -4287,7 +4287,7 @@ Reuse trackdb as authoritative directory independently of the chosen app archite
 **Acceptance criterion** Link a race to a directory track and update that track through ordinary moderation. The race retains the stable link, sees the approved values and gains no ability to bypass track rights.
 
 **Dependencies** [FR-0016](#fr-0016), [FR-0020](#fr-0020), [FR-0087](#fr-0087), [FR-0113](#fr-0113), [FR-0201](#fr-0201), [FR-0217](#fr-0217)  
-**Related decisions** [DEC-0021](../decisions/decision-register.md#dec-0021), [DEC-0032](../decisions/decision-register.md#dec-0032)  
+**Related decisions** [DEC-0033](../decisions/decision-register.md#dec-0033), [DEC-0032](../decisions/decision-register.md#dec-0032)  
 **Related issues** —  
 **Implementation status** Current status unverified.
 

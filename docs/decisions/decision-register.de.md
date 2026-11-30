@@ -30,20 +30,11 @@ Das Register dokumentiert die Entscheidungen des Projekteigentümers. `DEC-0018`
 | <a id="dec-0018"></a>`DEC-0018` | IBM Plex als verbindliche Projektschrift | Abgelöst | [Referenz](../design/guidelines.de.md) |
 | <a id="dec-0019"></a>`DEC-0019` | Dokumentationsstruktur | Angenommen | [Referenz](../README.de.md) |
 | <a id="dec-0020"></a>`DEC-0020` | Anweisungen für Repository-Agenten | Angenommen | [Referenz](../../AGENTS.de.md) |
+| <a id="dec-0021"></a>`DEC-0021` | Gesprächsarchivierung | Angenommen | [Referenz](../governance/project-instructions.de.md#gesprächsarchivierung) |
 
 ## Entscheidungen zu funktionalen Anforderungen
 
 Die folgenden Entscheidungen wurden in „04 · Requirements“ angenommen. Die Bestätigung zur anfänglichen Statusfilterung erfolgte bei der Konsolidierung.
-
-<a id="dec-0021"></a>
-### DEC-0021 · Kernumfang und Erweiterungen
-
-**Status** Angenommen  
-**Quelle** §7.3, §7.18–7.19
-
-Das gemeinschaftlich gepflegte Verzeichnis einschließlich Verwaltung und öffentlicher Informationen ist das Kernprodukt. Externe Rennsportintegrationen und das soziale Netzwerk sind spätere Erweiterungen mit gesonderter Implementierungsfreigabe. Die eigenständige oder integrierte Bereitstellung des Netzwerks bleibt offen.
-
-**Anforderungen** [FR-0010](../requirements/functional.de.md#fr-0010), [FR-0184](../requirements/functional.de.md#fr-0184), [FR-0201](../requirements/functional.de.md#fr-0201), [FR-0233](../requirements/functional.de.md#fr-0233)
 
 <a id="dec-0022"></a>
 ### DEC-0022 · Internationaler Ausbau
@@ -154,6 +145,16 @@ Für Streckendaten und Rechte bleibt trackdb maßgeblich. Externe Änderungen er
 Öffentliche Fahrer*innenprofile sind freiwillig und das Verzeichnis bleibt unabhängig nutzbar. Rennen verweisen auf vorhandene Strecken. Teilnahmeangaben sind von verbindlicher Anmeldung getrennt. Saison- und Serienteilnahme werden unter Beachtung ihrer Sichtbarkeit aus ausgewählten Rennen abgeleitet.
 
 **Anforderungen** [FR-0201](../requirements/functional.de.md#fr-0201), [FR-0202](../requirements/functional.de.md#fr-0202), [FR-0217](../requirements/functional.de.md#fr-0217), [FR-0218](../requirements/functional.de.md#fr-0218), [FR-0220](../requirements/functional.de.md#fr-0220), [FR-0221](../requirements/functional.de.md#fr-0221), [FR-0222](../requirements/functional.de.md#fr-0222), [FR-0232](../requirements/functional.de.md#fr-0232), [FR-0233](../requirements/functional.de.md#fr-0233)
+
+<a id="dec-0033"></a>
+### DEC-0033 · Kernumfang und Erweiterungen
+
+**Status** Angenommen  
+**Quelle** §7.3, §7.18–7.19
+
+Das gemeinschaftlich gepflegte Verzeichnis einschließlich Verwaltung und öffentlicher Informationen ist das Kernprodukt. Externe Rennsportintegrationen und das soziale Netzwerk sind spätere Erweiterungen mit gesonderter Implementierungsfreigabe. Die eigenständige oder integrierte Bereitstellung des Netzwerks bleibt offen.
+
+**Anforderungen** [FR-0010](../requirements/functional.de.md#fr-0010), [FR-0184](../requirements/functional.de.md#fr-0184), [FR-0201](../requirements/functional.de.md#fr-0201), [FR-0233](../requirements/functional.de.md#fr-0233)
 
 ## Angenommene Präzisierungen
 

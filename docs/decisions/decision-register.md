@@ -30,20 +30,11 @@ This register records the project owner's decisions. `DEC-0018` remains visible 
 | <a id="dec-0018"></a>`DEC-0018` | IBM Plex as mandatory project typeface | Superseded | [Reference](../design/guidelines.md) |
 | <a id="dec-0019"></a>`DEC-0019` | Documentation structure | Accepted | [Reference](../README.md) |
 | <a id="dec-0020"></a>`DEC-0020` | Repository agent instructions | Accepted | [Reference](../../AGENTS.md) |
+| <a id="dec-0021"></a>`DEC-0021` | Conversation archiving | Accepted | [Reference](../governance/project-instructions.md#conversation-archiving) |
 
 ## Functional requirements decisions
 
 The following decisions were accepted in “04 · Requirements”. The owner confirmed the initial status-filter behavior during consolidation.
-
-<a id="dec-0021"></a>
-### DEC-0021 · Core scope and extensions
-
-**Status** Accepted  
-**Source** §7.3, §7.18–7.19
-
-The community-maintained directory, including its management and public information functions, is the core product. External racing integrations and social networking are prospective extensions subject to separate implementation approval. The standalone or integrated deployment of the social network remains open.
-
-**Requirements** [FR-0010](../requirements/functional.md#fr-0010), [FR-0184](../requirements/functional.md#fr-0184), [FR-0201](../requirements/functional.md#fr-0201), [FR-0233](../requirements/functional.md#fr-0233)
 
 <a id="dec-0022"></a>
 ### DEC-0022 · International rollout
@@ -154,6 +145,16 @@ Trackdb remains authoritative for track data and rights. External changes requir
 Public driver profiles are voluntary and directory access remains independent. Races reference an existing directory track. Social attendance is separate from official registration and derives season and series attendance only from the actual selected races, subject to visibility.
 
 **Requirements** [FR-0201](../requirements/functional.md#fr-0201), [FR-0202](../requirements/functional.md#fr-0202), [FR-0217](../requirements/functional.md#fr-0217), [FR-0218](../requirements/functional.md#fr-0218), [FR-0220](../requirements/functional.md#fr-0220), [FR-0221](../requirements/functional.md#fr-0221), [FR-0222](../requirements/functional.md#fr-0222), [FR-0232](../requirements/functional.md#fr-0232), [FR-0233](../requirements/functional.md#fr-0233)
+
+<a id="dec-0033"></a>
+### DEC-0033 · Core scope and extensions
+
+**Status** Accepted  
+**Source** §7.3, §7.18–7.19
+
+The community-maintained directory, including its management and public information functions, is the core product. External racing integrations and social networking are prospective extensions subject to separate implementation approval. The standalone or integrated deployment of the social network remains open.
+
+**Requirements** [FR-0010](../requirements/functional.md#fr-0010), [FR-0184](../requirements/functional.md#fr-0184), [FR-0201](../requirements/functional.md#fr-0201), [FR-0233](../requirements/functional.md#fr-0233)
 
 ## Accepted review clarifications
 

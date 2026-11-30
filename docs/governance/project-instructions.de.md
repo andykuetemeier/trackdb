@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 1.0 | 2026-11-29 | Deutsch (de) |
+| Angenommen | 1.1 | 2026-11-30 | Deutsch (de) |
 
 ## Zusammenarbeit
 
@@ -49,3 +49,16 @@ Neue Funktionen benötigen vor der Implementierung eine Genehmigung. Produktions
 | 14 · Social Network | Soziales Netzwerk |
 
 Nutze für umfangreiche Recherchen eigene Recherche-Chats und für Implementierungen eigene Codex-Chats. Übertrage genehmigte Ergebnisse in die dauerhafte GitHub-Dokumentation. [Anweisungen für Repository-Agenten](../../AGENTS.de.md)
+
+## Gesprächsarchivierung
+
+Alle bestehenden und zukünftigen Unterhaltungen im ChatGPT-Projekt trackdb.org müssen als Markdown-Dateien in Google Drive archiviert werden.
+
+- Ablageverzeichnis: `Projects/trackdb.org/Conversations/`.
+- Pflege eine Markdown-Datei je Unterhaltung auf Grundlage des jeweiligen Chat-Titels.
+- Erhalte Originalsprache und Wortlaut, chronologische Reihenfolge, verfügbare Zeitangaben, Entscheidungen, Freigaben, Codeblöcke, Tabellen und relevante Verweise.
+- Ergänze neue Inhalte während der laufenden Projektarbeit ohne Duplikate oder Verlust bereits archivierter Inhalte.
+- Überprüfe erfolgreiche Speichervorgänge und kennzeichne unvollständige Verläufe oder fehlgeschlagene Synchronisierungsversuche ausdrücklich.
+- Rekonstruiere niemals fehlende Nachrichten und gib sie als ursprüngliche Gesprächsinhalte aus.
+
+Gesprächsarchive sind ergänzende Materialien und ersetzen keine genehmigte GitHub-Dokumentation. Siehe DEC-0021 im [Entscheidungsregister](../decisions/decision-register.de.md).

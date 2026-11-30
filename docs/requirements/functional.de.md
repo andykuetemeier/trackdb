@@ -275,7 +275,7 @@ trackdb stellt ein öffentlich zugängliches, international ausgerichtetes RC-Re
 **Abnahmekriterium** Lege im selben Gebiet einen veröffentlichten und einen ungeprüften Eintrag an. Ein Gast sieht nur den veröffentlichten Eintrag. Internationale Datensätze sind unabhängig von der Ausbauphase darstellbar.
 
 **Abhängigkeiten** [FR-0020](#fr-0020), [FR-0021](#fr-0021), [FR-0071](#fr-0071), [FR-0155](#fr-0155)  
-**Zugehörige Entscheidungen** [DEC-0021](../decisions/decision-register.de.md#dec-0021), [DEC-0022](../decisions/decision-register.de.md#dec-0022)  
+**Zugehörige Entscheidungen** [DEC-0033](../decisions/decision-register.de.md#dec-0033), [DEC-0022](../decisions/decision-register.de.md#dec-0022)  
 **Zugehörige Issues** [#1](https://github.com/andykuetemeier/trackdb/issues/1), [#3](https://github.com/andykuetemeier/trackdb/issues/3)  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
@@ -5249,7 +5249,7 @@ Die Auswahl konkreter Dienste erfolgt im Rahmen gesonderter technischer und wirt
 **Abnahmekriterium** Prüfe für jeden vorgeschlagenen Dienst Kategorie und gesondert bewerteten Funktionsumfang vor der Aktivierung.
 
 **Abhängigkeiten** [FR-0147](#fr-0147), [FR-0197](#fr-0197), [FR-0199](#fr-0199), [FR-0200](#fr-0200)  
-**Zugehörige Entscheidungen** [DEC-0021](../decisions/decision-register.de.md#dec-0021), [DEC-0031](../decisions/decision-register.de.md#dec-0031)  
+**Zugehörige Entscheidungen** [DEC-0033](../decisions/decision-register.de.md#dec-0033), [DEC-0031](../decisions/decision-register.de.md#dec-0031)  
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
@@ -5801,7 +5801,7 @@ Die Erstellung eines öffentlichen Profils erfolgt freiwillig.
 **Abnahmekriterium** Prüfe ohne Fahrer*innenprofil und bei nicht verfügbarem Netzwerk öffentliche Suche und Anzeige sowie Beiträge und Rechteanträge berechtigter Konten.
 
 **Abhängigkeiten** [FR-0010](#fr-0010), [FR-0068](#fr-0068), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101)  
-**Zugehörige Entscheidungen** [DEC-0021](../decisions/decision-register.de.md#dec-0021), [DEC-0032](../decisions/decision-register.de.md#dec-0032)  
+**Zugehörige Entscheidungen** [DEC-0033](../decisions/decision-register.de.md#dec-0033), [DEC-0032](../decisions/decision-register.de.md#dec-0032)  
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
@@ -6628,7 +6628,7 @@ trackdb bleibt die maßgebliche Quelle für Rennstreckeninformationen.
 **Abnahmekriterium** Verknüpfe ein Rennen mit einer Strecke und aktualisiere sie über reguläre Moderation. Das Rennen behält den stabilen Link, zeigt freigegebene Werte und umgeht keine Rechte.
 
 **Abhängigkeiten** [FR-0016](#fr-0016), [FR-0020](#fr-0020), [FR-0087](#fr-0087), [FR-0113](#fr-0113), [FR-0201](#fr-0201), [FR-0217](#fr-0217)  
-**Zugehörige Entscheidungen** [DEC-0021](../decisions/decision-register.de.md#dec-0021), [DEC-0032](../decisions/decision-register.de.md#dec-0032)  
+**Zugehörige Entscheidungen** [DEC-0033](../decisions/decision-register.de.md#dec-0033), [DEC-0032](../decisions/decision-register.de.md#dec-0032)  
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
