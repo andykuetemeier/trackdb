@@ -30,7 +30,7 @@ This register records the project owner's decisions. `DEC-0018` remains visible 
 | <a id="dec-0018"></a>`DEC-0018` | IBM Plex as mandatory project typeface | Superseded | [Reference](../design/guidelines.md) |
 | <a id="dec-0019"></a>`DEC-0019` | Documentation structure | Accepted | [Reference](../README.md) |
 | <a id="dec-0020"></a>`DEC-0020` | Repository agent instructions | Accepted | [Reference](../../AGENTS.md) |
-| <a id="dec-0021"></a>`DEC-0021` | Conversation archiving | Accepted | [Reference](../governance/project-instructions.md#conversation-archiving) |
+| <a id="dec-0021"></a>`DEC-0021` | Conversation archiving in native Google Docs | Accepted | [Reference](../governance/project-instructions.md#conversation-archiving) |
 
 ## Functional requirements decisions
 

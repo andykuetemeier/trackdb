@@ -4,11 +4,11 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Entwurf zur Prüfung | 2.0 | 2026-11-30 | Deutsch (de) |
+| Angenommen | 2.0 | 2026-11-30 | Deutsch (de) |
 
 Diese Spezifikation konsolidiert alle 233 funktionalen Anforderungen des freigegebenen Gesprächs „04 · Requirements“. Die 16 Funktionsbereiche wurden in §7.4–7.19 einzeln freigegeben, die acht Präzisierungen in §7.20 und die Konsolidierung in §7.21. Seitenangaben beziehen sich auf das Projektarchiv des Gesprächs. Die anschließende Bestätigung zur Umkreisliste wendet den Standardstatusfilter bereits beim Erstaufruf an.
 
-Die Anforderungen sind angenommen. Diese Dokumentfassung dient der Prüfung. Die Abnahmeszenarien beschreiben die spätere Überprüfung. Der einzelne Implementierungsstand ist für die aktuelle Version noch nicht verifiziert. Historische Issues verweisen auf ihren ursprünglichen Umfang. Abhängigkeiten beschreiben fachliche Beziehungen, die bei gemeinsam genutzten Regeln wechselseitig sein können. Sie legen keine Implementierungsreihenfolge fest.
+Die Anforderungen und diese konsolidierte Fassung sind angenommen. Die Abnahmeszenarien beschreiben die spätere Überprüfung der Umsetzung. Der einzelne Implementierungsstand ist für die aktuelle Version noch nicht verifiziert. Historische Issues verweisen auf ihren ursprünglichen Umfang. Abhängigkeiten beschreiben fachliche Beziehungen, die bei gemeinsam genutzten Regeln wechselseitig sein können. Sie legen keine Implementierungsreihenfolge fest.
 
 Das Rennstreckenverzeichnis und seine Verwaltungs- und Informationsfunktionen bilden den Kern. [Externe Integrationen](#externe-integrationen) und das [soziale Netzwerk](#soziales-netzwerk) sind spätere Erweiterungen mit gesonderter Implementierungsfreigabe. [Entscheidungsregister](../decisions/decision-register.de.md)
 

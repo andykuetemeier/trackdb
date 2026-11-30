@@ -6,6 +6,8 @@ Freigegeben · 30. November 2026 · Maßgeblich ist die englische Fassung.
 
 Imperative bezeichnen freigegebene Anforderungen. „Soll“, „bevorzugen“ und „anstreben“ kennzeichnen abgestufte Ziele. Umsetzung, kostenpflichtige Dienste und produktive Releases benötigen eine gesonderte Freigabe. Für detaillierte Abnahmewerte und Messbedingungen gelten bis zu einer ausdrücklichen Änderung die in der Zuordnungsmatrix referenzierten freigegebenen Quellabschnitte.
 
+Das Prüfpaket für Phase 8 liegt im Google-Drive-Projektordner `Projects/trackdb.org/trackdb-phase-8-review/`. `traceability.csv` enthält die Quellabschnitte, Detailkriterien und zugehörigen Anforderungskennungen. `relocation-register.csv` nennt vorgeschlagene Ablageorte für 212 Detailvorgaben. `consolidation-report.md` erläutert die Zuordnung und ihre Grenzen. Das Prüfpaket erfordert Zugriff auf den Projektordner.
+
 ## 8.1 Performance
 
 - **NFR-C01-01** Am 75. Perzentil gelten LCP ≤2,5 s, INP ≤200 ms und CLS ≤0,1.

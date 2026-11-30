@@ -30,7 +30,7 @@ Das Register dokumentiert die Entscheidungen des Projekteigentümers. `DEC-0018`
 | <a id="dec-0018"></a>`DEC-0018` | IBM Plex als verbindliche Projektschrift | Abgelöst | [Referenz](../design/guidelines.de.md) |
 | <a id="dec-0019"></a>`DEC-0019` | Dokumentationsstruktur | Angenommen | [Referenz](../README.de.md) |
 | <a id="dec-0020"></a>`DEC-0020` | Anweisungen für Repository-Agenten | Angenommen | [Referenz](../../AGENTS.de.md) |
-| <a id="dec-0021"></a>`DEC-0021` | Gesprächsarchivierung | Angenommen | [Referenz](../governance/project-instructions.de.md#gesprächsarchivierung) |
+| <a id="dec-0021"></a>`DEC-0021` | Gesprächsarchivierung in nativen Google-Dokumenten | Angenommen | [Referenz](../governance/project-instructions.de.md#gesprächsarchivierung) |
 
 ## Entscheidungen zu funktionalen Anforderungen
 
