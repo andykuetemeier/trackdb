@@ -4,7 +4,7 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Accepted | 1.0 | 2026-11-29 | English (en), authoritative |
+| Accepted | 1.1 | 2026-11-30 | English (en), authoritative |
 
 ## 1. Project Identity
 
@@ -95,3 +95,7 @@ Application source code is `AGPL-3.0-only`. The racing track database, documenta
 ## 16. AI Collaboration and Reporting
 
 Use existing project information before asking for details already provided. Base requirements, research results, implementation details, and reports of completed actions on available evidence. Verify external operations before reporting success. Report changes, affected files, relevant GitHub Issues, tests, documentation updates, limitations, and decisions requiring approval. Keep project knowledge in persistent GitHub documentation so it remains accessible independently of individual conversations. [Project instructions](docs/governance/project-instructions.md)
+
+## 17. Conversation archiving
+
+Follow the approved [conversation archiving policy](docs/governance/project-instructions.md#conversation-archiving) (DEC-0021). Archive project conversations in `Projects/trackdb.org/Conversations/` in Google Drive where access permits; verify writes and disclose incomplete histories or failed synchronization. Do not substitute archives for approved GitHub documentation.
