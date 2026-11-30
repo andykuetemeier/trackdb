@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 1.0 | 2026-11-29 | Deutsch (de) |
+| Angenommen | 1.1 | 2026-11-30 | Deutsch (de) |
 
 ## 1. Projektidentität
 
@@ -95,3 +95,7 @@ Anwendungsquellcode steht unter `AGPL-3.0-only`. Die Rennstreckendatenbank, Doku
 ## 16. KI-Zusammenarbeit und Berichterstattung
 
 Nutze vorhandene Projektinformationen, bevor du bereits bereitgestellte Angaben erfragst. Stütze Anforderungen, Rechercheergebnisse, Implementierungsdetails und Berichte über erledigte Maßnahmen auf verfügbare Nachweise. Überprüfe externe Vorgänge, bevor du Erfolg meldest. Berichte Änderungen, betroffene Dateien, einschlägige GitHub Issues, Tests, Dokumentationsänderungen, Einschränkungen und genehmigungspflichtige Entscheidungen. Halte Projektwissen dauerhaft in GitHub zugänglich, unabhängig von einzelnen Unterhaltungen. [Projektanweisungen](docs/governance/project-instructions.de.md)
+
+## 17. Gesprächsarchivierung
+
+Befolge die genehmigte [Archivierungsrichtlinie](docs/governance/project-instructions.de.md#gesprächsarchivierung) (DEC-0021). Archiviere Projektunterhaltungen bei verfügbarem Zugriff in `Projects/trackdb.org/Conversations/` in Google Drive; überprüfe Speichervorgänge und benenne unvollständige Verläufe oder fehlgeschlagene Synchronisierungen. Archive ersetzen keine genehmigte GitHub-Dokumentation.
