@@ -12,9 +12,9 @@ Die Tabelle zeigt die genehmigte Zielstruktur. Lege weitere Dateien und Verzeich
 | Dokumentationsverzeichnis | [`README.de.md`](README.de.md) | — |
 | Projektleitung | [`governance/project-organization.de.md`](governance/project-organization.de.md)<br>[`governance/project-instructions.de.md`](governance/project-instructions.de.md)<br>[`governance/language-policy.de.md`](governance/language-policy.de.md) | — |
 | Produkt | [`product/licensing.de.md`](product/licensing.de.md) | `product/vision.md`<br>`product/scope.md`<br>`product/brand.md`<br>`product/roadmap.md` |
-| Anforderungen | [`requirements/functional.de.md`](requirements/functional.de.md) | `requirements/non-functional.md`<br>`requirements/permissions.md`<br>`requirements/user-flows.md` |
+| Anforderungen | [`requirements/functional.de.md`](requirements/functional.de.md)<br>[`requirements/non-functional.de.md`](requirements/non-functional.de.md) | `requirements/permissions.md`<br>`requirements/user-flows.md` |
 | Design | [`design/guidelines.de.md`](design/guidelines.de.md) | `design/components.md`<br>`design/prototypes/` |
-| Architektur | — | `architecture/overview.md`<br>`architecture/data-model.md`<br>`architecture/database.md`<br>`architecture/api.md`<br>`architecture/security.md`<br>`architecture/internationalization.md` |
+| Architektur | [`architecture/overview.de.md`](architecture/overview.de.md) | `architecture/data-model.md`<br>`architecture/database.md`<br>`architecture/api.md`<br>`architecture/security.md`<br>`architecture/internationalization.md` |
 | Entwicklung | [`development/technical-guide.de.md`](development/technical-guide.de.md) | `development/coding.md`<br>`development/testing.md`<br>`development/deployment.md` |
 | Betrieb | [`operations/cost-control.de.md`](operations/cost-control.de.md)<br>[`operations/privacy-review.de.md`](operations/privacy-review.de.md) | `operations/infrastructure.md` |
 | Entscheidungen | [`decisions/README.de.md`](decisions/README.de.md)<br>[`decisions/decision-register.de.md`](decisions/decision-register.de.md) | — |

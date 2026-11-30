@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 1.1 | 2026-11-30 | Deutsch (de) |
+| Angenommen | 1.2 | 2026-11-30 | Deutsch (de) |
 
 ## 1. Projektidentität
 
@@ -45,7 +45,7 @@ Der Ablauf umfasst Idee, Konzeptentwicklung, bei Bedarf Recherche, Spezifikation
 
 ## 7. Technischer Ist-Stand
 
-Die eingecheckte Anwendung nutzt HTML, CSS, JavaScript-Module im Browser, Firebase Hosting, Firebase Authentication, Cloud Firestore und Google Maps. Firebase Hosting stellt `public/` direkt bereit. Das Repository hat keinen Frontend-Build-Schritt. Diese Implementierung beschreibt den Ist-Stand. Die dauerhafte Architektur ist offen. Hole vor der Einführung von Frameworks, Build-Systemen oder zusätzlicher Infrastruktur eine Genehmigung ein. [Technischer Leitfaden](docs/development/technical-guide.de.md)
+Die aktuelle Implementierung nutzt HTML, CSS, JavaScript-Module im Browser, Firebase Hosting, Firebase Authentication, Cloud Firestore und Google Maps. Firebase Hosting liefert `public/` direkt aus. Das Repository hat keinen Frontend-Build-Schritt. Die [Systemarchitektur](docs/architecture/overview.de.md) hält die freigegebene Zielarchitektur fest. Die aktuelle Implementierung beschreibt der [technische Leitfaden](docs/development/technical-guide.de.md).
 
 ## 8. Benutzeroberfläche und Barrierefreiheit
 
@@ -53,7 +53,7 @@ Befolge Material Design 3 und genehmigte Designspezifikationen. Erhalte und verb
 
 ## 9. Internationalisierung
 
-Englisch ist die Standardsprache der Anwendung. Deutsch ist die zweite unterstützte Anwendungssprache. Unterstütze weitere Sprachen und folge der genehmigten Lokalisierungsarchitektur, sobald sie feststeht. [Sprachrichtlinie](docs/governance/language-policy.de.md)
+Englisch ist die Standardsprache der Anwendung. Deutsch ist die zweite unterstützte Anwendungssprache. Unterstütze weitere Sprachen und folge der [freigegebenen Lokalisierungsarchitektur](docs/architecture/overview.de.md#98-internationalisierung-und-lokalisierung). [Sprachrichtlinie](docs/governance/language-policy.de.md)
 
 ## 10. Lokale Entwicklung
 
