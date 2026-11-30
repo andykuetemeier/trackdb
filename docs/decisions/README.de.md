@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 1.0 | 2026-11-29 | Deutsch (de) |
+| Angenommen | 1.1 | 2026-11-30 | Deutsch (de) |
 
 Halte allgemeine Projektentscheidungen im [Entscheidungsregister](decision-register.de.md) und wesentliche Architekturentscheidungen als Architecture Decision Records (ADRs) fest. Verknüpfe zugehörige Entscheidungen, Anforderungen, GitHub Issues und Implementierungen.
 
@@ -27,6 +27,15 @@ Halte allgemeine Projektentscheidungen im [Entscheidungsregister](decision-regis
 
 Nur angenommene Entscheidungen begründen verbindliche Projektanforderungen. Wende bei widersprüchlichen Quellen die [Informationshierarchie](../governance/project-organization.de.md#informationshierarchie) an und bitte den Projekteigentümer, inhaltliche Konflikte zu klären.
 
+## Architekturentscheidungen
+
+- [ADR-0001 · Native Webanwendung auf Firebase](ADR-0001-native-web-and-firebase.de.md)
+- [ADR-0002 · Firebase-Identität und ressourcenbezogene Rechte](ADR-0002-firebase-authorization.de.md)
+- [ADR-0003 · Geohash-Abfragen für die geografische Streckensuche](ADR-0003-geographic-track-search.de.md)
+- [ADR-0004 · Gemeinsame Anwendung mit JSON-Sprachressourcen](ADR-0004-localization-resources.de.md)
+
+Alle Entscheidungen aus Phase 9 stehen in der [Systemarchitektur](../architecture/overview.de.md).
+
 ## Offene Entscheidungen
 
 Die folgenden Themen stehen zur Spezifikation und Genehmigung aus.
@@ -35,13 +44,11 @@ Die folgenden Themen stehen zur Spezifikation und Genehmigung aus.
 - Logo und detaillierte Markenidentität.
 - Vollständiger funktionaler Umfang.
 - Endgültiges Datenmodell.
-- Künftige Frontend-Architektur.
 - Umsetzung der Material-Design-3-Komponenten.
 - Integrationen externer Rennsportplattformen.
 - Vollständiges Datenschutzkonzept.
-- Lokalisierungsarchitektur.
+- Konkrete Verzeichnisstruktur für Sprachressourcen.
 - Integration oder Trennung des sozialen Netzwerks.
 - Programmierstandards.
-- CI/CD-Strategie.
-- Branching-Strategie.
+- Weitergehende CI/CD-Automatisierung bei konkretem Bedarf.
 - Anwendungsversionierung.
