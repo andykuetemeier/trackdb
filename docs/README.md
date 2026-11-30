@@ -12,9 +12,9 @@ The table records the approved target structure. Create additional files and dir
 | Documentation index | [`README.md`](README.md) | — |
 | Governance | [`governance/project-organization.md`](governance/project-organization.md)<br>[`governance/project-instructions.md`](governance/project-instructions.md)<br>[`governance/language-policy.md`](governance/language-policy.md) | — |
 | Product | [`product/licensing.md`](product/licensing.md) | `product/vision.md`<br>`product/scope.md`<br>`product/brand.md`<br>`product/roadmap.md` |
-| Requirements | [`requirements/functional.md`](requirements/functional.md) | `requirements/non-functional.md`<br>`requirements/permissions.md`<br>`requirements/user-flows.md` |
+| Requirements | [`requirements/functional.md`](requirements/functional.md)<br>[`requirements/non-functional.md`](requirements/non-functional.md) | `requirements/permissions.md`<br>`requirements/user-flows.md` |
 | Design | [`design/guidelines.md`](design/guidelines.md) | `design/components.md`<br>`design/prototypes/` |
-| Architecture | — | `architecture/overview.md`<br>`architecture/data-model.md`<br>`architecture/database.md`<br>`architecture/api.md`<br>`architecture/security.md`<br>`architecture/internationalization.md` |
+| Architecture | [`architecture/overview.md`](architecture/overview.md) | `architecture/data-model.md`<br>`architecture/database.md`<br>`architecture/api.md`<br>`architecture/security.md`<br>`architecture/internationalization.md` |
 | Development | [`development/technical-guide.md`](development/technical-guide.md) | `development/coding.md`<br>`development/testing.md`<br>`development/deployment.md` |
 | Operations | [`operations/cost-control.md`](operations/cost-control.md)<br>[`operations/privacy-review.md`](operations/privacy-review.md) | `operations/infrastructure.md` |
 | Decisions | [`decisions/README.md`](decisions/README.md)<br>[`decisions/decision-register.md`](decisions/decision-register.md) | — |
