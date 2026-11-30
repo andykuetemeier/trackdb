@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 1.0 | 2026-11-29 | Deutsch (de) |
+| Angenommen | 1.1 | 2026-11-30 | Deutsch (de) |
 
 Das Register dokumentiert die Entscheidungen des Projekteigentümers. `DEC-0018` bleibt als abgelöste Entscheidung nachvollziehbar. Die Datumsangabe oben bezieht sich auf das Dokument. [Entscheidungsmanagement und offene Entscheidungen](README.de.md)
 
@@ -30,3 +30,4 @@ Das Register dokumentiert die Entscheidungen des Projekteigentümers. `DEC-0018`
 | `DEC-0018` | IBM Plex als verbindliche Projektschrift | Abgelöst | [Referenz](../design/guidelines.de.md) |
 | `DEC-0019` | Dokumentationsstruktur | Angenommen | [Referenz](../README.de.md) |
 | `DEC-0020` | Anweisungen für Repository-Agenten | Angenommen | [Referenz](../../AGENTS.de.md) |
+| `DEC-0021` | Gesprächsarchivierung | Angenommen | [Referenz](../governance/project-instructions.de.md#gesprächsarchivierung) |

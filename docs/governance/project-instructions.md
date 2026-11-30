@@ -4,7 +4,7 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Accepted | 1.0 | 2026-11-29 | English (en), authoritative |
+| Accepted | 1.1 | 2026-11-30 | English (en), authoritative |
 
 ## Collaboration
 
@@ -49,3 +49,16 @@ New features require approval before implementation. Production deployments requ
 | 14 · Social Network | Social network |
 
 Use separate research chats for substantial research and separate Codex chats for implementation. Transfer approved results into persistent GitHub documentation. [Repository agent instructions](../../AGENTS.md)
+
+## Conversation archiving
+
+All existing and future conversations within the ChatGPT project trackdb.org must be archived as Markdown files in Google Drive.
+
+- Storage directory: `Projects/trackdb.org/Conversations/`.
+- Maintain one Markdown file per conversation, using the conversation title as the basis for the filename.
+- Preserve original language and wording, chronological order, timestamps where available, decisions, approvals, code blocks, tables and relevant references.
+- Append new content during ongoing project work without duplicates or loss of previously archived content.
+- Verify successful storage operations and explicitly identify incomplete histories or failed synchronization attempts.
+- Never reconstruct missing messages and present them as original conversation content.
+
+Conversation archives are supplementary materials and do not replace approved GitHub documentation. See DEC-0021 in the [decision register](../decisions/decision-register.md).

@@ -4,7 +4,7 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Accepted | 1.0 | 2026-11-29 | English (en), authoritative |
+| Accepted | 1.1 | 2026-11-30 | English (en), authoritative |
 
 This register records the project owner's decisions. `DEC-0018` remains visible as a superseded decision. The date above applies to the document revision. [Decision management and open decisions](README.md)
 
@@ -30,3 +30,4 @@ This register records the project owner's decisions. `DEC-0018` remains visible 
 | `DEC-0018` | IBM Plex as mandatory project typeface | Superseded | [Reference](../design/guidelines.md) |
 | `DEC-0019` | Documentation structure | Accepted | [Reference](../README.md) |
 | `DEC-0020` | Repository agent instructions | Accepted | [Reference](../../AGENTS.md) |
+| `DEC-0021` | Conversation archiving | Accepted | [Reference](../governance/project-instructions.md#conversation-archiving) |
