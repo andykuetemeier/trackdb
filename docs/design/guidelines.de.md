@@ -41,3 +41,9 @@ Befolge die [Icon-Richtlinien von Material Design 3](https://m3.material.io/styl
 Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbschema mit festgelegten Werten für die Material-Farbrollen und die zugehörigen Inhaltsfarben. Beachte für diese Paare die einschlägigen Kontrastvorgaben. Die konkrete Farbpalette ist eine eigene Designentscheidung.
 
 [Farbsystem](https://m3.material.io/styles/color/system/overview) · [Farbrollen](https://m3.material.io/styles/color/roles) · [Auswahl eines Farbschemas](https://m3.material.io/styles/color/choosing-a-scheme) · [Statisches Basisschema](https://m3.material.io/styles/color/static/baseline) · [Quellen für dynamische Farben](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Erweiterte Farbanpassung](https://m3.material.io/styles/color/advanced/overview) · [Ressourcen zur Farbgestaltung](https://m3.material.io/styles/color/resources)
+
+### Oberflächenhöhen (Elevation)
+
+Wende die Richtlinien von Material Design 3 an, um Höhenunterschiede zwischen Oberflächen darzustellen. Nutze die Höhenstufen und Tokens, die für die jeweilige Komponente und ihren Zustand vorgesehen sind. Setze Oberflächenfarben und Schatten gemäß den einschlägigen Richtlinien ein, damit die visuelle Hierarchie erkennbar ist.
+
+[Übersicht](https://m3.material.io/styles/elevation/overview) · [Anwendung von Elevation](https://m3.material.io/styles/elevation/applying-elevation) · [Elevation-Tokens](https://m3.material.io/styles/elevation/tokens)
