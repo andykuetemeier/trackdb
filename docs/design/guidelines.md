@@ -38,7 +38,13 @@ Follow the [Material Design 3 icon guidelines](https://m3.material.io/styles/ico
 
 ### Color
 
-Follow the Material Design 3 color guidelines. Use a static color scheme with predefined values for Material color roles and their corresponding content colors. Apply the relevant contrast guidance to these pairings. The specific palette is a separate design decision.
+Follow the Material Design 3 color guidelines. Use a static color scheme with predefined values for Material color roles and their corresponding content colors. Apply the relevant contrast guidance to these pairings. Build the static scheme from the following base colors. Derive and verify the full set of Material color roles and their contrast pairings from these inputs.
+
+| Role | Color | RGB | HEX |
+| --- | --- | --- | --- |
+| Primary | Black | `0, 0, 0` | `#000000` |
+| Secondary | Red | `227, 0, 15` | `#E3000F` |
+| Tertiary | Blue | `131, 192, 234` | `#83C0EA` |
 
 [Color system](https://m3.material.io/styles/color/system/overview) · [Color roles](https://m3.material.io/styles/color/roles) · [Choosing a scheme](https://m3.material.io/styles/color/choosing-a-scheme) · [Static baseline](https://m3.material.io/styles/color/static/baseline) · [Dynamic color sources](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Advanced color customization](https://m3.material.io/styles/color/advanced/overview) · [Color resources](https://m3.material.io/styles/color/resources)
 
