@@ -38,7 +38,13 @@ Befolge die [Icon-Richtlinien von Material Design 3](https://m3.material.io/styl
 
 ### Farbe
 
-Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbschema mit festgelegten Werten für die Material-Farbrollen und die zugehörigen Inhaltsfarben. Beachte für diese Paare die einschlägigen Kontrastvorgaben. Die konkrete Farbpalette ist eine eigene Designentscheidung.
+Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbschema mit festgelegten Werten für die Material-Farbrollen und die zugehörigen Inhaltsfarben. Beachte für diese Paare die einschlägigen Kontrastvorgaben. Baue das statische Farbschema auf den folgenden Basisfarben auf. Leite daraus die vollständigen Material-Farbrollen ab und prüfe die Kontraste der zugehörigen Farbpaare.
+
+| Rolle | Farbe | RGB | HEX |
+| --- | --- | --- | --- |
+| Primär | Schwarz | `0, 0, 0` | `#000000` |
+| Sekundär | Rot | `227, 0, 15` | `#E3000F` |
+| Tertiär | Blau | `131, 192, 234` | `#83C0EA` |
 
 [Farbsystem](https://m3.material.io/styles/color/system/overview) · [Farbrollen](https://m3.material.io/styles/color/roles) · [Auswahl eines Farbschemas](https://m3.material.io/styles/color/choosing-a-scheme) · [Statisches Basisschema](https://m3.material.io/styles/color/static/baseline) · [Quellen für dynamische Farben](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Erweiterte Farbanpassung](https://m3.material.io/styles/color/advanced/overview) · [Ressourcen zur Farbgestaltung](https://m3.material.io/styles/color/resources)
 
