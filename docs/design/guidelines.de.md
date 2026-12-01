@@ -47,3 +47,9 @@ Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbs
 Wende die Richtlinien von Material Design 3 an, um Höhenunterschiede zwischen Oberflächen darzustellen. Nutze die Höhenstufen und Tokens, die für die jeweilige Komponente und ihren Zustand vorgesehen sind. Setze Oberflächenfarben und Schatten gemäß den einschlägigen Richtlinien ein, damit die visuelle Hierarchie erkennbar ist.
 
 [Übersicht](https://m3.material.io/styles/elevation/overview) · [Anwendung von Elevation](https://m3.material.io/styles/elevation/applying-elevation) · [Elevation-Tokens](https://m3.material.io/styles/elevation/tokens)
+
+### Abstände (Spacing)
+
+Wende die Abstandsrichtlinien von Material Design 3 an. Nutze die einschlägigen Abstands-Tokens, um Außenabstände, Innenabstände und Zwischenräume einheitlich festzulegen. Nutze Abstände, um zusammengehörige Informationen zu gruppieren und Abschnitte voneinander abzuheben.
+
+[Übersicht](https://m3.material.io/styles/spacing/overview) · [Anwendung von Abständen](https://m3.material.io/styles/spacing/applying-spacing) · [Abstands-Tokens](https://m3.material.io/styles/spacing/tokens)
