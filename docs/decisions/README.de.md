@@ -41,7 +41,7 @@ Alle Entscheidungen aus Phase 9 stehen in der [Systemarchitektur](../architectur
 Die folgenden Themen stehen zur Spezifikation und Genehmigung aus.
 
 - Langfristige Produktvision.
-- Logo und detaillierte Markenidentität.
+- Endgültige Gestaltung von Schriftzug und Bildzeichen. [Markenidentität](../product/brand.de.md)
 - Vollständiger funktionaler Umfang.
 - Endgültiges Datenmodell.
 - Umsetzung der Material-Design-3-Komponenten.
