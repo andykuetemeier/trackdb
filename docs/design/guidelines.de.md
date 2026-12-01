@@ -35,3 +35,9 @@ Material Design 3 verwendet Roboto als Standardschrift in seiner Typografieskala
 ### Icons
 
 Befolge die [Icon-Richtlinien von Material Design 3](https://m3.material.io/styles/icons/overview). Verwende Icons aus der Sammlung Material Icons im [Icon-Katalog von Google Fonts](https://fonts.google.com/icons). Fehlt ein passendes Icon in der Sammlung, gestalte ein eigenes Icon nach denselben Richtlinien von Material Design 3.
+
+### Farbe
+
+Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbschema mit festgelegten Werten für die Material-Farbrollen und die zugehörigen Inhaltsfarben. Beachte für diese Paare die einschlägigen Kontrastvorgaben. Die konkrete Farbpalette ist eine eigene Designentscheidung.
+
+[Farbsystem](https://m3.material.io/styles/color/system/overview) · [Farbrollen](https://m3.material.io/styles/color/roles) · [Auswahl eines Farbschemas](https://m3.material.io/styles/color/choosing-a-scheme) · [Statisches Basisschema](https://m3.material.io/styles/color/static/baseline) · [Quellen für dynamische Farben](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Erweiterte Farbanpassung](https://m3.material.io/styles/color/advanced/overview) · [Ressourcen zur Farbgestaltung](https://m3.material.io/styles/color/resources)
