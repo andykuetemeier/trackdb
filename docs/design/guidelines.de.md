@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Angenommen | 1.1 | 2026-12-01 | Deutsch (de) |
 
-Google Material Design 3 ist der genehmigte Designstandard (`DEC-0008`). Die frühere Vorgabe, IBM Plex verbindlich einzusetzen (`DEC-0018`), ist abgelöst. Die detaillierte Markenidentität und die Umsetzung der Material-Design-3-Komponenten stehen zur Spezifikation und Genehmigung aus. [Offizielle Referenz zu Material Design 3](https://m3.material.io/) · [Entscheidungsregister](../decisions/decision-register.de.md)
+Google Material Design 3 ist der genehmigte Designstandard (`DEC-0008`). Die frühere Vorgabe, IBM Plex verbindlich einzusetzen (`DEC-0018`), ist abgelöst. Die [Markenidentität](../product/brand.de.md) enthält die freigegebene Positionierung und die Werte. Die Umsetzung der Material-Design-3-Komponenten steht zur Spezifikation und Genehmigung aus. [Offizielle Referenz zu Material Design 3](https://m3.material.io/) · [Entscheidungsregister](../decisions/decision-register.de.md)
 
 ## Kommunikation und visuelle Gestaltung
 
