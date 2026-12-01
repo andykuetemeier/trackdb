@@ -31,3 +31,7 @@ Apply the Material Design 3 typography guidelines to trackdb’s visual design. 
 Material Design 3 uses Roboto as the default in its type scale and lists Roboto Flex, Roboto Serif, and Roboto Mono as additional typefaces. Its font guidance also lists Noto Sans as a fallback for unsupported writing systems.
 
 [Overview](https://m3.material.io/styles/typography/overview) · [Fonts](https://m3.material.io/styles/typography/fonts) · [Type scale and tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Applying type](https://m3.material.io/styles/typography/applying-type) · [Editorial treatments](https://m3.material.io/styles/typography/editorial-treatments)
+
+### Icons
+
+Follow the [Material Design 3 icon guidelines](https://m3.material.io/styles/icons/overview). Use icons from the Material Icons collection in the [Google Fonts icon catalog](https://fonts.google.com/icons). When the collection has no suitable icon, design the custom icon according to the same Material Design 3 guidelines.
