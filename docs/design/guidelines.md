@@ -47,3 +47,9 @@ Follow the Material Design 3 color guidelines. Use a static color scheme with pr
 Apply the Material Design 3 elevation guidelines to convey the relative height of surfaces. Use the elevation levels and tokens specified for the relevant component and state. Use surface colors and shadows according to the applicable guidance to make the hierarchy clear.
 
 [Elevation overview](https://m3.material.io/styles/elevation/overview) · [Applying elevation](https://m3.material.io/styles/elevation/applying-elevation) · [Elevation tokens](https://m3.material.io/styles/elevation/tokens)
+
+### Spacing
+
+Apply the Material Design 3 spacing guidelines. Use the applicable spacing tokens to set margins, padding, and gaps consistently. Use spacing to group related information and distinguish sections.
+
+[Spacing overview](https://m3.material.io/styles/spacing/overview) · [Applying spacing](https://m3.material.io/styles/spacing/applying-spacing) · [Spacing tokens](https://m3.material.io/styles/spacing/tokens)
