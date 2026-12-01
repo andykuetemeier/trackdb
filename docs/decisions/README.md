@@ -41,7 +41,7 @@ The complete Phase 9 decisions are in the [system architecture](../architecture/
 The following topics remain subject to specification and approval.
 
 - Long-term product vision.
-- Logo and detailed brand identity.
+- Final wordmark and brand symbol artwork. [Brand identity](../product/brand.md)
 - Complete functional scope.
 - Final data model.
 - Material Design 3 component implementation.
