@@ -23,3 +23,9 @@ Befolge den genehmigten Standard und die einschlägigen Designspezifikationen. E
 - **Interaktion.** [Gesten](https://m3.material.io/foundations/interaction/gestures) · [Eingabemethoden](https://m3.material.io/foundations/interaction/inputs) · [Auswahl](https://m3.material.io/foundations/interaction/selection) · [Interaktionszustände](https://m3.material.io/foundations/interaction/states/overview)
 - **Layout.** [Layoutübersicht](https://m3.material.io/foundations/layout/layout-overview/overview) · [Grundstruktur](https://m3.material.io/foundations/layout/scaffold/overview) · [Raster und Abstände](https://m3.material.io/foundations/layout/grids-spacing/overview) · [Breakpoints](https://m3.material.io/foundations/layout/breakpoints/overview) · [Bidirektionalität und RTL](https://m3.material.io/foundations/layout/bidirectionality-rtl) · [Kanonische Layoutbeispiele](https://m3.material.io/foundations/layout/canonical-examples/overview)
 - **Gebrauchstauglichkeit.** [Übersicht](https://m3.material.io/foundations/usability/overview)
+
+### Typografie
+
+Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Orientiere dich bei der Schriftauswahl an den Empfehlungen für Schriftfamilien und nutze die Hinweise zur redaktionellen Typografie für redaktionelle Inhalte, wo sie einschlägig sind.
+
+[Übersicht](https://m3.material.io/styles/typography/overview) · [Schriftfamilien](https://m3.material.io/styles/typography/fonts) · [Typografieskala und Tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Anwendung der Typografie](https://m3.material.io/styles/typography/applying-type) · [Redaktionelle Typografie](https://m3.material.io/styles/typography/editorial-treatments)
