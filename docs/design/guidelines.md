@@ -35,3 +35,9 @@ Material Design 3 uses Roboto as the default in its type scale and lists Roboto 
 ### Icons
 
 Follow the [Material Design 3 icon guidelines](https://m3.material.io/styles/icons/overview). Use icons from the Material Icons collection in the [Google Fonts icon catalog](https://fonts.google.com/icons). When the collection has no suitable icon, design the custom icon according to the same Material Design 3 guidelines.
+
+### Color
+
+Follow the Material Design 3 color guidelines. Use a static color scheme with predefined values for Material color roles and their corresponding content colors. Apply the relevant contrast guidance to these pairings. The specific palette is a separate design decision.
+
+[Color system](https://m3.material.io/styles/color/system/overview) · [Color roles](https://m3.material.io/styles/color/roles) · [Choosing a scheme](https://m3.material.io/styles/color/choosing-a-scheme) · [Static baseline](https://m3.material.io/styles/color/static/baseline) · [Dynamic color sources](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Advanced color customization](https://m3.material.io/styles/color/advanced/overview) · [Color resources](https://m3.material.io/styles/color/resources)
