@@ -4,7 +4,7 @@
 
 | Status | Version | Last updated | Language |
 | --- | --- | --- | --- |
-| Accepted | 2.0 | 2026-11-30 | English (en), authoritative |
+| Accepted | 2.1 | 2026-12-02 | English (en), authoritative |
 
 This specification consolidates all 233 functional requirements from the approved conversation “04 · Requirements”. Its 16 groups were approved individually in §7.4–7.19, the eight clarifications in §7.20, and consolidation in §7.21. Page references refer to the project archive of that conversation. The subsequent owner confirmation applies the default status filter to the initial nearby results.
 
@@ -3212,12 +3212,12 @@ Publish project overview, mission, objectives, community contributions, coverage
 
 **Description and functional rules**
 
-Publish clear per-asset licensing with full-text links, including GNU AGPL-3.0-only for source, CC BY-NC-SA 4.0 for database, documentation, editorial content and original graphics and icons, and all rights reserved for project name and logo. Address third-party notices separately.
+Publish clear licensing information for each asset category as defined in the [project licensing policy](../product/licensing.md), with links to the full license texts where applicable. Identify track data cleared for publication, documentation and standalone editorial texts as CC BY-SA 4.0. Present third-party license notices separately.
 
-**Acceptance criterion** Inspect the license notice, compare each asset category and follow the full text links. Third-party terms are shown separately where applicable.
+**Acceptance criterion** Inspect the public licensing information without signing in. Compare every asset category and its terms with the project licensing policy, follow the applicable full-text links and verify that third-party notices appear separately.
 
 **Dependencies** [FR-0176](#fr-0176)  
-**Related decisions** [DEC-0007](../decisions/decision-register.md#dec-0007)  
+**Related decisions** [DEC-0034](../decisions/decision-register.md#dec-0034)  
 **Related issues** —  
 **Implementation status** Current status unverified.
 
@@ -3576,12 +3576,12 @@ Plan a documented public read API for approved public track information, with lo
 
 **Description and functional rules**
 
-Plan separately approved public JSON, CSV and GeoJSON exports. Include provenance, license and generation time, consistent with CC BY-NC-SA 4.0.
+Plan public JSON, CSV and GeoJSON exports of published track data cleared for release under the [project licensing policy](../product/licensing.md). Include provenance, the applicable license and attribution notices, and the generation time. Exclude nonpublic information. Introducing public exports requires separate approval.
 
-**Acceptance criterion** After separate export approval, generate all three formats and check their origin, license, timestamp and absence of nonpublic information.
+**Acceptance criterion** After separate export approval, generate all three formats from fixtures containing records cleared for export, records without the required rights clearance and nonpublic information. Verify that only eligible public data is included and that each export carries provenance, the applicable license and attribution notices, and the generation time.
 
 **Dependencies** [FR-0140](#fr-0140), [FR-0174](#fr-0174), [FR-0192](#fr-0192)  
-**Related decisions** [DEC-0007](../decisions/decision-register.md#dec-0007), [DEC-0031](../decisions/decision-register.md#dec-0031)  
+**Related decisions** [DEC-0034](../decisions/decision-register.md#dec-0034), [DEC-0031](../decisions/decision-register.md#dec-0031)  
 **Related issues** —  
 **Implementation status** Current status unverified.
 
