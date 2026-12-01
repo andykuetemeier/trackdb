@@ -28,4 +28,6 @@ Befolge den genehmigten Standard und die einschlägigen Designspezifikationen. E
 
 Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Orientiere dich bei der Schriftauswahl an den Empfehlungen für Schriftfamilien und nutze die Hinweise zur redaktionellen Typografie für redaktionelle Inhalte, wo sie einschlägig sind.
 
+Material Design 3 verwendet Roboto als Standardschrift in seiner Typografieskala und führt Roboto Flex, Roboto Serif und Roboto Mono als weitere Schriftfamilien auf. Noto Sans dient laut Schriftrichtlinie als Fallback für nicht unterstützte Schriftsysteme.
+
 [Übersicht](https://m3.material.io/styles/typography/overview) · [Schriftfamilien](https://m3.material.io/styles/typography/fonts) · [Typografieskala und Tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Anwendung der Typografie](https://m3.material.io/styles/typography/applying-type) · [Redaktionelle Typografie](https://m3.material.io/styles/typography/editorial-treatments)
