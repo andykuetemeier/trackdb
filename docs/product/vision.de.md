@@ -38,7 +38,7 @@ Menschen sollen Rennstrecken ergänzen, Informationen aktualisieren, Fehler meld
 
 ## 10.4.7 – Zugängliche und wiederverwendbare Daten
 
-Strukturierte Streckendaten sollen über dokumentierte Schnittstellen und unter geeigneten Lizenzbedingungen wiederverwendbar sein. Mögliche Anwendungen sind Club- und Serienwebseiten, Rennmanagementsysteme, Navigationsanwendungen, RC-Modellsport-Portale, externe Anwendungen und statistische Auswertungen. Wiederverwendung kann das gemeinsame Interesse an richtigen und aktuellen Daten stärken. Für die Wiederverwendung gilt die [freigegebene Lizenzregelung](licensing.de.md), einschließlich CC BY-NC-SA 4.0 für die Rennstreckendatenbank.
+Strukturierte Streckendaten sollen über dokumentierte Schnittstellen und unter geeigneten Lizenzbedingungen wiederverwendbar sein. Mögliche Anwendungen sind Club- und Serienwebseiten, Rennmanagementsysteme, Navigationsanwendungen, RC-Modellsport-Portale, externe Anwendungen und statistische Auswertungen. Wiederverwendung kann das gemeinsame Interesse an richtigen und aktuellen Daten stärken. Für die Wiederverwendung gilt die [freigegebene Lizenzregelung](licensing.de.md).
 
 ## 10.4.8 – Wirtschaftliches Selbstverständnis
 

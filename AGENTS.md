@@ -90,7 +90,7 @@ The production Firebase project is `trackdb-app` and the production domain is `t
 
 ## 15. Licensing
 
-Application source code is `AGPL-3.0-only`. The racing track database, documentation, editorial content, and original graphics and icons are `CC-BY-NC-SA-4.0`. All rights are reserved for the project name and logo. Preserve third-party license notices and attribution requirements. [Licensing policy](docs/product/licensing.md)
+Application source code is `AGPL-3.0-only`. Track data cleared for publication, documentation, and standalone editorial texts are `CC-BY-SA-4.0`. Original graphics and icons are `CC-BY-NC-SA-4.0`. All rights are reserved for the project name and logo. Preserve third-party license notices and attribution requirements. [Licensing policy](docs/product/licensing.md)
 
 ## 16. AI Collaboration and Reporting
 

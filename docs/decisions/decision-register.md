@@ -16,7 +16,7 @@ This register records the project owner's decisions. `DEC-0018` remains visible 
 | <a id="dec-0004"></a>`DEC-0004` | GitHub as the single source of truth | Accepted | [Reference](../governance/project-organization.md) |
 | <a id="dec-0005"></a>`DEC-0005` | Google Drive for supplementary project materials | Accepted | [Reference](../governance/project-organization.md) |
 | <a id="dec-0006"></a>`DEC-0006` | Firebase as application infrastructure | Accepted | [Reference](../governance/project-organization.md) |
-| <a id="dec-0007"></a>`DEC-0007` | Project licensing model | Accepted | [Reference](../product/licensing.md) |
+| <a id="dec-0007"></a>`DEC-0007` | Original project licensing model | Superseded by `DEC-0034` | [Successor decision](#dec-0034) |
 | <a id="dec-0008"></a>`DEC-0008` | Google Material Design 3 | Accepted | [Reference](../design/guidelines.md) |
 | <a id="dec-0009"></a>`DEC-0009` | English as the default language | Accepted | [Reference](../governance/language-policy.md) |
 | <a id="dec-0010"></a>`DEC-0010` | German as the second project language | Accepted | [Reference](../governance/language-policy.md) |
@@ -231,3 +231,11 @@ Derived season and series participation follows the allowed visibility of the un
 Use specifically authorized functions for privacy and administrative deletion. They do not grant general access to confidential moderation records.
 
 **Requirements** [FR-0110](../requirements/functional.md#fr-0110), [FR-0135](../requirements/functional.md#fr-0135), [FR-0139](../requirements/functional.md#fr-0139), [FR-0140](../requirements/functional.md#fr-0140)
+
+<a id="dec-0034"></a>
+### DEC-0034 · Commercial reuse of track data and texts
+
+**Status** Accepted  
+**Approved** 2026-12-02
+
+CC BY-SA 4.0 replaces CC BY-NC-SA 4.0 for track data cleared for publication, documentation, and standalone editorial texts. The other license assignments from `DEC-0007` continue to apply. [Licensing policy](../product/licensing.md)

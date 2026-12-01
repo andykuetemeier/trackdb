@@ -92,8 +92,8 @@ See the [licensing policy](docs/product/licensing.md) and [license files](LICENS
 | Project material | License |
 | --- | --- |
 | Application source code | [GNU AGPL v3.0 only](LICENSE) (`AGPL-3.0-only`) |
-| Racing track database | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Documentation and editorial content | CC BY-NC-SA 4.0 |
+| Racing track database (track data cleared for publication) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Documentation and standalone editorial texts | CC BY-SA 4.0 |
 | Original graphics and icons | CC BY-NC-SA 4.0 |
 | IBM Plex Sans | [SIL Open Font License 1.1](public/fonts/ibm-plex-sans-OFL.txt) |
 | [Open Location Code](https://github.com/google/open-location-code/tree/83986da0156bbf51fba33d0327d8ca4b7f955c89/js) | [Apache License 2.0](public/vendor/open-location-code-LICENSE.txt) |

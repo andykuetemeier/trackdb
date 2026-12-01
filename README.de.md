@@ -61,8 +61,8 @@ Siehe die [Lizenzrichtlinie](docs/product/licensing.de.md) und die [Lizenztexte]
 | Projektmaterial | Lizenz |
 | --- | --- |
 | Anwendungsquellcode | [GNU AGPL ausschließlich in Version 3.0](LICENSE) (`AGPL-3.0-only`) |
-| Rennstreckendatenbank | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Dokumentation und redaktionelle Inhalte | CC BY-NC-SA 4.0 |
+| Rennstreckendatenbank (zur Veröffentlichung freigegebene Streckendaten) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Dokumentation und eigenständige redaktionelle Texte | CC BY-SA 4.0 |
 | Eigene Grafiken und Symbole | CC BY-NC-SA 4.0 |
 | IBM Plex Sans | [SIL Open Font License 1.1](public/fonts/ibm-plex-sans-OFL.txt) |
 | [Open Location Code](https://github.com/google/open-location-code/tree/83986da0156bbf51fba33d0327d8ca4b7f955c89/js) | [Apache License 2.0](public/vendor/open-location-code-LICENSE.txt) |

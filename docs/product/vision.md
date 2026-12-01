@@ -38,7 +38,7 @@ Enable people to add tracks, update information, report errors, manage track pro
 
 ## 10.4.7 – Accessible and reusable data
 
-Make structured track data reusable through documented interfaces and suitable licensing. Potential uses include club and series websites, race management systems, navigation tools, RC motorsport portals, external applications and statistical analysis. Reuse can increase the shared incentive to keep the data accurate and current. The [approved licensing policy](licensing.md) governs reuse, including CC BY-NC-SA 4.0 for the race track database.
+Make structured track data reusable through documented interfaces and suitable licensing. Potential uses include club and series websites, race management systems, navigation tools, RC motorsport portals, external applications and statistical analysis. Reuse can increase the shared incentive to keep the data accurate and current. The [approved licensing policy](licensing.md) governs reuse.
 
 ## 10.4.8 – Purpose and funding
 
