@@ -52,9 +52,9 @@ Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbs
 
 [Farbsystem](https://m3.material.io/styles/color/system/overview) · [Farbrollen](https://m3.material.io/styles/color/roles) · [Auswahl eines Farbschemas](https://m3.material.io/styles/color/choosing-a-scheme) · [Statisches Basisschema](https://m3.material.io/styles/color/static/baseline) · [Quellen für dynamische Farben](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Erweiterte Farbanpassung](https://m3.material.io/styles/color/advanced/overview) · [Ressourcen zur Farbgestaltung](https://m3.material.io/styles/color/resources)
 
-#### Vorgeschlagene statische Farbpalette
+#### Statische Farbpalette
 
-**Status** Proposed. Die helle und die dunkle Spalte definieren zwei feste Varianten. Ob die Anwendung beide Varianten anbietet, ist offen.
+**Status** Angenommen. Die helle und die dunkle Spalte definieren zwei feste Varianten. Ob die Anwendung beide Varianten anbietet, ist offen.
 
 ##### Ableitung
 
