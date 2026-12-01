@@ -24,6 +24,10 @@ Follow the approved standard and applicable design specifications. Preserve and 
 - **Layout.** [Layout overview](https://m3.material.io/foundations/layout/layout-overview/overview) · [Scaffold](https://m3.material.io/foundations/layout/scaffold/overview) · [Grids and spacing](https://m3.material.io/foundations/layout/grids-spacing/overview) · [Breakpoints](https://m3.material.io/foundations/layout/breakpoints/overview) · [Bidirectionality and RTL](https://m3.material.io/foundations/layout/bidirectionality-rtl) · [Canonical examples](https://m3.material.io/foundations/layout/canonical-examples/overview)
 - **Usability.** [Usability overview](https://m3.material.io/foundations/usability/overview)
 
+### Wordmark and brand symbol
+
+Use both the trackdb wordmark and a brand symbol from launch. Their final artwork requires approval.
+
 ### Typography
 
 Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use the font guidance when evaluating typefaces and the editorial treatments for editorial content where applicable.
