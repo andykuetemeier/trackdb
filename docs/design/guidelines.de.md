@@ -52,6 +52,88 @@ Befolge die Farbrichtlinien von Material Design 3. Verwende ein statisches Farbs
 
 [Farbsystem](https://m3.material.io/styles/color/system/overview) · [Farbrollen](https://m3.material.io/styles/color/roles) · [Auswahl eines Farbschemas](https://m3.material.io/styles/color/choosing-a-scheme) · [Statisches Basisschema](https://m3.material.io/styles/color/static/baseline) · [Quellen für dynamische Farben](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Erweiterte Farbanpassung](https://m3.material.io/styles/color/advanced/overview) · [Ressourcen zur Farbgestaltung](https://m3.material.io/styles/color/resources)
 
+#### Vorgeschlagene statische Farbpalette
+
+**Status** Proposed. Die helle und die dunkle Spalte definieren zwei feste Varianten. Ob die Anwendung beide Varianten anbietet, ist offen.
+
+##### Ableitung
+
+Berechne die sRGB-Werte vorab mit den [Material Color Utilities](https://github.com/material-foundation/material-color-utilities) 0.3.0. Verwende deren Material-3-Rollenzuordnung mit `DynamicScheme`, der Variante `TONAL_SPOT`, Standardkontrast (`0`) und den folgenden angepassten HCT-Tonpaletten.
+
+- Primär und Neutral verwenden eine aus Schwarz abgeleitete unbunte Palette (Chroma 0).
+- Sekundär und Tertiär übernehmen Farbton und Chroma der exakten roten und blauen Basisfarbe.
+- Die Neutralvariante übernimmt den blauen Farbton mit Chroma 8 für einen leichten kühlen Stich. Die Fehlerrollen verwenden die Standard-Fehlerpalette des Werkzeugs (Farbton 25, Chroma 84).
+
+Die Basisfarben sind die Eingaben für die Tonpaletten. Verwende für Bedienelemente und die dazugehörigen Vordergrundfarben die folgenden Rollenwerte. Setze bei Fehlern die `error`-Rollen mit einem eindeutigen Hinweistext ein, da Sekundärrot und Fehlerrot ähnlich wirken können. Verwende `outline` für Abgrenzungen, die Informationen vermitteln, und `outline-variant` für dekorative Trennlinien.
+
+##### Akzent- und Fehlerrollen
+
+| Rolle | Hell | Dunkel |
+| --- | --- | --- |
+| `primary` | `#5E5E5E` | `#C6C6C6` |
+| `on-primary` | `#FFFFFF` | `#303030` |
+| `primary-container` | `#E2E2E2` | `#474747` |
+| `on-primary-container` | `#474747` | `#E2E2E2` |
+| `secondary` | `#C0000B` | `#FFB4AA` |
+| `on-secondary` | `#FFFFFF` | `#690003` |
+| `secondary-container` | `#FFDAD5` | `#930006` |
+| `on-secondary-container` | `#930006` | `#FFDAD5` |
+| `tertiary` | `#1E648A` | `#91CEF8` |
+| `on-tertiary` | `#FFFFFF` | `#00344C` |
+| `tertiary-container` | `#C8E6FF` | `#004C6D` |
+| `on-tertiary-container` | `#004C6D` | `#C8E6FF` |
+| `error` | `#BA1A1A` | `#FFB4AB` |
+| `on-error` | `#FFFFFF` | `#690005` |
+| `error-container` | `#FFDAD6` | `#93000A` |
+| `on-error-container` | `#93000A` | `#FFDAD6` |
+
+##### Oberflächen, Konturen und ergänzende Rollen
+
+| Rolle | Hell | Dunkel |
+| --- | --- | --- |
+| `background` | `#F9F9F9` | `#131313` |
+| `on-background` | `#1B1B1B` | `#E2E2E2` |
+| `surface` | `#F9F9F9` | `#131313` |
+| `surface-dim` | `#DADADA` | `#131313` |
+| `surface-bright` | `#F9F9F9` | `#393939` |
+| `surface-container-lowest` | `#FFFFFF` | `#0E0E0E` |
+| `surface-container-low` | `#F3F3F3` | `#1B1B1B` |
+| `surface-container` | `#EEEEEE` | `#1F1F1F` |
+| `surface-container-high` | `#E8E8E8` | `#2A2A2A` |
+| `surface-container-highest` | `#E2E2E2` | `#353535` |
+| `on-surface` | `#1B1B1B` | `#E2E2E2` |
+| `surface-variant` | `#DDE3EA` | `#41484D` |
+| `on-surface-variant` | `#41484D` | `#C1C7CE` |
+| `inverse-surface` | `#303030` | `#E2E2E2` |
+| `inverse-on-surface` | `#F1F1F1` | `#303030` |
+| `outline` | `#71787E` | `#8B9198` |
+| `outline-variant` | `#C1C7CE` | `#41484D` |
+| `shadow` | `#000000` | `#000000` |
+| `scrim` | `#000000` | `#000000` |
+| `surface-tint` | `#5E5E5E` | `#C6C6C6` |
+| `inverse-primary` | `#C6C6C6` | `#5E5E5E` |
+
+##### Feste Akzentrollen
+
+| Rolle | Fester Wert |
+| --- | --- |
+| `primary-fixed` | `#E2E2E2` |
+| `primary-fixed-dim` | `#C6C6C6` |
+| `on-primary-fixed` | `#1B1B1B` |
+| `on-primary-fixed-variant` | `#474747` |
+| `secondary-fixed` | `#FFDAD5` |
+| `secondary-fixed-dim` | `#FFB4AA` |
+| `on-secondary-fixed` | `#410001` |
+| `on-secondary-fixed-variant` | `#930006` |
+| `tertiary-fixed` | `#C8E6FF` |
+| `tertiary-fixed-dim` | `#91CEF8` |
+| `on-tertiary-fixed` | `#001E2E` |
+| `on-tertiary-fixed-variant` | `#004C6D` |
+
+##### Kontrastprüfung
+
+Je Variante wurden 72 Textfarbpaare mit der [Kontrastberechnung nach WCAG 2.2](https://www.w3.org/TR/WCAG22/#contrast-minimum) geprüft. Dazu zählen die vorgesehenen Vordergrund-Hintergrund-Paare und die Primär-, Sekundär-, Tertiär- und Fehlerrollen auf den acht Hauptoberflächen. Der niedrigste Textkontrast liegt bei 4,62:1 in der hellen und 5,01:1 in der dunklen Variante. Für `outline` auf diesen Flächen liegt das Minimum bei 3,20:1 beziehungsweise 3,63:1. Die Prüfung umfasst deckende Rollenfarben. Prüfe die tatsächlichen Komponentenzustände, Überlagerungen und Interaktionen im Browser.
+
 ### Oberflächenhöhen (Elevation)
 
 Wende die Richtlinien von Material Design 3 an, um Höhenunterschiede zwischen Oberflächen darzustellen. Nutze die Höhenstufen und Tokens, die für die jeweilige Komponente und ihren Zustand vorgesehen sind. Setze Oberflächenfarben und Schatten gemäß den einschlägigen Richtlinien ein, damit die visuelle Hierarchie erkennbar ist.
