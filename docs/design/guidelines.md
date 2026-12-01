@@ -30,9 +30,9 @@ Use both the trackdb wordmark and a brand symbol from launch. Their final artwor
 
 ### Typography
 
-Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use Material Design 3’s default typefaces for trackdb and apply its editorial treatments where applicable.
+Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use the four typefaces listed below for trackdb and apply its editorial treatments where applicable.
 
-Use Roboto for both the Brand and Plain typeface roles. Use the Noto Sans family appropriate to the writing system as a fallback when Roboto lacks coverage.
+The trackdb typefaces are Roboto, Roboto Flex, Roboto Serif, and Roboto Mono. Roboto is the Material Design 3 type scale default. The project-specific uses of the four typefaces remain to be defined.
 
 [Overview](https://m3.material.io/styles/typography/overview) · [Fonts](https://m3.material.io/styles/typography/fonts) · [Type scale and tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Applying type](https://m3.material.io/styles/typography/applying-type) · [Editorial treatments](https://m3.material.io/styles/typography/editorial-treatments)
 
