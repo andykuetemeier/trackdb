@@ -11,7 +11,7 @@ The table records the approved target structure. Create additional files and dir
 | Repository root | [`../README.md`](../README.md)<br>[`../AGENTS.md`](../AGENTS.md)<br>[`../CONTRIBUTING.md`](../CONTRIBUTING.md)<br>[`../LICENSES/README.md`](../LICENSES/README.md)<br>[`../LICENSE`](../LICENSE)<br>[`../LICENSES/CC-BY-NC-SA-4.0.txt`](../LICENSES/CC-BY-NC-SA-4.0.txt) | — |
 | Documentation index | [`README.md`](README.md) | — |
 | Governance | [`governance/project-organization.md`](governance/project-organization.md)<br>[`governance/project-instructions.md`](governance/project-instructions.md)<br>[`governance/language-policy.md`](governance/language-policy.md) | — |
-| Product | [`product/licensing.md`](product/licensing.md) | `product/vision.md`<br>`product/scope.md`<br>`product/brand.md`<br>`product/roadmap.md` |
+| Product | [`product/licensing.md`](product/licensing.md)<br>[`product/vision.md`](product/vision.md) | `product/scope.md`<br>`product/brand.md`<br>`product/roadmap.md` |
 | Requirements | [`requirements/functional.md`](requirements/functional.md)<br>[`requirements/non-functional.md`](requirements/non-functional.md) | `requirements/permissions.md`<br>`requirements/user-flows.md` |
 | Design | [`design/guidelines.md`](design/guidelines.md) | `design/components.md`<br>`design/prototypes/` |
 | Architecture | [`architecture/overview.md`](architecture/overview.md) | `architecture/data-model.md`<br>`architecture/database.md`<br>`architecture/api.md`<br>`architecture/security.md`<br>`architecture/internationalization.md` |
