@@ -28,4 +28,6 @@ Follow the approved standard and applicable design specifications. Preserve and 
 
 Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use the font guidance when evaluating typefaces and the editorial treatments for editorial content where applicable.
 
+Material Design 3 uses Roboto as the default in its type scale and lists Roboto Flex, Roboto Serif, and Roboto Mono as additional typefaces. Its font guidance also lists Noto Sans as a fallback for unsupported writing systems.
+
 [Overview](https://m3.material.io/styles/typography/overview) · [Fonts](https://m3.material.io/styles/typography/fonts) · [Type scale and tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Applying type](https://m3.material.io/styles/typography/applying-type) · [Editorial treatments](https://m3.material.io/styles/typography/editorial-treatments)
