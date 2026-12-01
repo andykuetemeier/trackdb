@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Angenommen | 1.1 | 2026-12-01 | Deutsch (de) |
 
-Google Material Design 3 ist der genehmigte Designstandard (`DEC-0008`). Die frühere Vorgabe, IBM Plex verbindlich einzusetzen (`DEC-0018`), ist abgelöst. Schriftauswahl, detaillierte Markenidentität und die Umsetzung der Material-Design-3-Komponenten stehen zur Spezifikation und Genehmigung aus. [Offizielle Referenz zu Material Design 3](https://m3.material.io/) · [Entscheidungsregister](../decisions/decision-register.de.md)
+Google Material Design 3 ist der genehmigte Designstandard (`DEC-0008`). Die frühere Vorgabe, IBM Plex verbindlich einzusetzen (`DEC-0018`), ist abgelöst. Die detaillierte Markenidentität und die Umsetzung der Material-Design-3-Komponenten stehen zur Spezifikation und Genehmigung aus. [Offizielle Referenz zu Material Design 3](https://m3.material.io/) · [Entscheidungsregister](../decisions/decision-register.de.md)
 
 ## Kommunikation und visuelle Gestaltung
 
@@ -30,9 +30,9 @@ Verwende den Schriftzug trackdb und ein Bildzeichen von Anfang an. Die endgülti
 
 ### Typografie
 
-Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Orientiere dich bei der Schriftauswahl an den Empfehlungen für Schriftfamilien und nutze die Hinweise zur redaktionellen Typografie für redaktionelle Inhalte, wo sie einschlägig sind.
+Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Verwende für trackdb die Standardschriften von Material Design 3 und berücksichtige die Hinweise zur redaktionellen Typografie, wo sie einschlägig sind.
 
-Material Design 3 verwendet Roboto als Standardschrift in seiner Typografieskala und führt Roboto Flex, Roboto Serif und Roboto Mono als weitere Schriftfamilien auf. Noto Sans dient laut Schriftrichtlinie als Fallback für nicht unterstützte Schriftsysteme.
+Verwende Roboto für beide Schriftrollen, Brand und Plain. Wenn Roboto ein Schriftsystem nicht abdeckt, verwende die passende Noto-Sans-Schrift als Ersatz.
 
 [Übersicht](https://m3.material.io/styles/typography/overview) · [Schriftfamilien](https://m3.material.io/styles/typography/fonts) · [Typografieskala und Tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Anwendung der Typografie](https://m3.material.io/styles/typography/applying-type) · [Redaktionelle Typografie](https://m3.material.io/styles/typography/editorial-treatments)
 
