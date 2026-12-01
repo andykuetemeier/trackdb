@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Accepted | 1.1 | 2026-12-01 | English (en), authoritative |
 
-Google Material Design 3 is the approved design standard (`DEC-0008`). The former IBM Plex typeface mandate (`DEC-0018`) is superseded. Detailed brand identity and Material Design 3 component implementation remain open for specification and approval. [Official Material Design 3 reference](https://m3.material.io/) · [Decision register](../decisions/decision-register.md)
+Google Material Design 3 is the approved design standard (`DEC-0008`). The former IBM Plex typeface mandate (`DEC-0018`) is superseded. See the [brand identity](../product/brand.md) for the approved positioning and values. Material Design 3 component implementation remains open for specification and approval. [Official Material Design 3 reference](https://m3.material.io/) · [Decision register](../decisions/decision-register.md)
 
 ## Communication and visual design
 
