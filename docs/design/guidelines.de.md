@@ -15,3 +15,11 @@ Die einschlägigen [Foundations von Material Design 3](https://m3.material.io/fo
 Gestalte dezent und nutze die visuelle Hierarchie, damit Menschen Informationen finden, verstehen und danach handeln können.
 
 Befolge den genehmigten Standard und die einschlägigen Designspezifikationen. Erhalte und verbessere semantisches HTML, Tastaturnavigation, Fokussteuerung, barrierefreie Formulare und Statusmeldungen, Screenreader-Kompatibilität, responsive Layouts und Farbkontraste. Prüfe die Einhaltung, bevor du vollständige Barrierefreiheit oder Designkonformität angibst.
+
+### Material Design 3 Foundations im Detail
+
+- **Barrierefreiheit.** [Grundsätze](https://m3.material.io/foundations/overview/principles) · [Gestaltung](https://m3.material.io/foundations/designing/overview) · [Schreiben und Text](https://m3.material.io/foundations/writing/best-practices)
+- **Content Design.** [Übersicht](https://m3.material.io/foundations/content-design/overview) · [Alternativtexte](https://m3.material.io/foundations/content-design/alt-text) · [Schreiben für ein internationales Publikum](https://m3.material.io/foundations/content-design/global-writing/overview) · [Benachrichtigungen](https://m3.material.io/foundations/content-design/notifications) · [Empfehlungen für UX-Texte](https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices)
+- **Interaktion.** [Gesten](https://m3.material.io/foundations/interaction/gestures) · [Eingabemethoden](https://m3.material.io/foundations/interaction/inputs) · [Auswahl](https://m3.material.io/foundations/interaction/selection) · [Interaktionszustände](https://m3.material.io/foundations/interaction/states/overview)
+- **Layout.** [Layoutübersicht](https://m3.material.io/foundations/layout/layout-overview/overview) · [Grundstruktur](https://m3.material.io/foundations/layout/scaffold/overview) · [Raster und Abstände](https://m3.material.io/foundations/layout/grids-spacing/overview) · [Breakpoints](https://m3.material.io/foundations/layout/breakpoints/overview) · [Bidirektionalität und RTL](https://m3.material.io/foundations/layout/bidirectionality-rtl) · [Kanonische Layoutbeispiele](https://m3.material.io/foundations/layout/canonical-examples/overview)
+- **Gebrauchstauglichkeit.** [Übersicht](https://m3.material.io/foundations/usability/overview)
