@@ -41,3 +41,9 @@ Follow the [Material Design 3 icon guidelines](https://m3.material.io/styles/ico
 Follow the Material Design 3 color guidelines. Use a static color scheme with predefined values for Material color roles and their corresponding content colors. Apply the relevant contrast guidance to these pairings. The specific palette is a separate design decision.
 
 [Color system](https://m3.material.io/styles/color/system/overview) · [Color roles](https://m3.material.io/styles/color/roles) · [Choosing a scheme](https://m3.material.io/styles/color/choosing-a-scheme) · [Static baseline](https://m3.material.io/styles/color/static/baseline) · [Dynamic color sources](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Advanced color customization](https://m3.material.io/styles/color/advanced/overview) · [Color resources](https://m3.material.io/styles/color/resources)
+
+### Elevation
+
+Apply the Material Design 3 elevation guidelines to convey the relative height of surfaces. Use the elevation levels and tokens specified for the relevant component and state. Use surface colors and shadows according to the applicable guidance to make the hierarchy clear.
+
+[Elevation overview](https://m3.material.io/styles/elevation/overview) · [Applying elevation](https://m3.material.io/styles/elevation/applying-elevation) · [Elevation tokens](https://m3.material.io/styles/elevation/tokens)
