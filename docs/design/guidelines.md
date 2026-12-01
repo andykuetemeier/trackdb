@@ -52,9 +52,9 @@ Follow the Material Design 3 color guidelines. Use a static color scheme with pr
 
 [Color system](https://m3.material.io/styles/color/system/overview) · [Color roles](https://m3.material.io/styles/color/roles) · [Choosing a scheme](https://m3.material.io/styles/color/choosing-a-scheme) · [Static baseline](https://m3.material.io/styles/color/static/baseline) · [Dynamic color sources](https://m3.material.io/styles/color/dynamic/choosing-a-source) · [Advanced color customization](https://m3.material.io/styles/color/advanced/overview) · [Color resources](https://m3.material.io/styles/color/resources)
 
-#### Proposed static palette
+#### Static palette
 
-**Status** Proposed. The light and dark columns define two fixed variants. Whether to offer both variants in the application is open.
+**Status** Accepted. The light and dark columns define two fixed variants. Whether to offer both variants in the application is open.
 
 ##### Generation
 
