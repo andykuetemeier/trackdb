@@ -16,7 +16,7 @@ Das Register dokumentiert die Entscheidungen des Projekteigentümers. `DEC-0018`
 | <a id="dec-0004"></a>`DEC-0004` | GitHub als einzige maßgebliche Quelle | Angenommen | [Referenz](../governance/project-organization.de.md) |
 | <a id="dec-0005"></a>`DEC-0005` | Google Drive für ergänzende Projektmaterialien | Angenommen | [Referenz](../governance/project-organization.de.md) |
 | <a id="dec-0006"></a>`DEC-0006` | Firebase als Anwendungsinfrastruktur | Angenommen | [Referenz](../governance/project-organization.de.md) |
-| <a id="dec-0007"></a>`DEC-0007` | Lizenzmodell des Projekts | Angenommen | [Referenz](../product/licensing.de.md) |
+| <a id="dec-0007"></a>`DEC-0007` | Ursprüngliches Lizenzmodell des Projekts | Ersetzt durch `DEC-0034` | [Nachfolgebeschluss](#dec-0034) |
 | <a id="dec-0008"></a>`DEC-0008` | Google Material Design 3 | Angenommen | [Referenz](../design/guidelines.de.md) |
 | <a id="dec-0009"></a>`DEC-0009` | Englisch als Standardsprache | Angenommen | [Referenz](../governance/language-policy.de.md) |
 | <a id="dec-0010"></a>`DEC-0010` | Deutsch als zweite Projektsprache | Angenommen | [Referenz](../governance/language-policy.de.md) |
@@ -231,3 +231,11 @@ Abgeleitete Saison- und Serienteilnahme folgt der zulässigen Sichtbarkeit der z
 Datenschutz- und administrative Löschvorgänge verwenden gesondert autorisierte Funktionen. Daraus entsteht kein allgemeiner Zugriff auf vertrauliche Moderationsinhalte.
 
 **Anforderungen** [FR-0110](../requirements/functional.de.md#fr-0110), [FR-0135](../requirements/functional.de.md#fr-0135), [FR-0139](../requirements/functional.de.md#fr-0139), [FR-0140](../requirements/functional.de.md#fr-0140)
+
+<a id="dec-0034"></a>
+### DEC-0034 · Kommerzielle Nachnutzung von Streckendaten und Texten
+
+**Status** Angenommen  
+**Freigabe** 2026-12-02
+
+CC BY-SA 4.0 ersetzt CC BY-NC-SA 4.0 für die zur Veröffentlichung freigegebenen Rennstreckendaten, Dokumentation und eigenständigen redaktionellen Texte. Die übrigen Lizenzzuordnungen aus `DEC-0007` gelten weiter. [Lizenzrichtlinie](../product/licensing.de.md)

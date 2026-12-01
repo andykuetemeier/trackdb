@@ -90,7 +90,7 @@ Das produktive Firebase-Projekt lautet `trackdb-app`, die Produktionsdomain `tra
 
 ## 15. Lizenzierung
 
-Anwendungsquellcode steht unter `AGPL-3.0-only`. Die Rennstreckendatenbank, Dokumentation, redaktionelle Inhalte und eigene Grafiken und Symbole stehen unter `CC-BY-NC-SA-4.0`. Für Projektname und Logo bleiben alle Rechte vorbehalten. Erhalte Lizenz- und Namensnennungshinweise Dritter. [Lizenzrichtlinie](docs/product/licensing.de.md)
+Anwendungsquellcode steht unter `AGPL-3.0-only`. Für die zur Veröffentlichung freigegebenen Rennstreckendaten, die Dokumentation und eigenständige redaktionelle Texte gilt `CC-BY-SA-4.0`. Eigene Grafiken und Symbole stehen unter `CC-BY-NC-SA-4.0`. Für Projektname und Logo bleiben alle Rechte vorbehalten. Erhalte Lizenz- und Namensnennungshinweise Dritter. [Lizenzrichtlinie](docs/product/licensing.de.md)
 
 ## 16. KI-Zusammenarbeit und Berichterstattung
 
