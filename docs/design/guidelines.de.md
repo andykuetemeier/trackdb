@@ -24,6 +24,10 @@ Befolge den genehmigten Standard und die einschlägigen Designspezifikationen. E
 - **Layout.** [Layoutübersicht](https://m3.material.io/foundations/layout/layout-overview/overview) · [Grundstruktur](https://m3.material.io/foundations/layout/scaffold/overview) · [Raster und Abstände](https://m3.material.io/foundations/layout/grids-spacing/overview) · [Breakpoints](https://m3.material.io/foundations/layout/breakpoints/overview) · [Bidirektionalität und RTL](https://m3.material.io/foundations/layout/bidirectionality-rtl) · [Kanonische Layoutbeispiele](https://m3.material.io/foundations/layout/canonical-examples/overview)
 - **Gebrauchstauglichkeit.** [Übersicht](https://m3.material.io/foundations/usability/overview)
 
+### Schriftzug und Bildzeichen
+
+Verwende den Schriftzug trackdb und ein Bildzeichen von Anfang an. Die endgültige Gestaltung beider Elemente braucht eine Freigabe.
+
 ### Typografie
 
 Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Orientiere dich bei der Schriftauswahl an den Empfehlungen für Schriftfamilien und nutze die Hinweise zur redaktionellen Typografie für redaktionelle Inhalte, wo sie einschlägig sind.
