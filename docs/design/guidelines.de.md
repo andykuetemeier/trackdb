@@ -31,3 +31,7 @@ Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltun
 Material Design 3 verwendet Roboto als Standardschrift in seiner Typografieskala und führt Roboto Flex, Roboto Serif und Roboto Mono als weitere Schriftfamilien auf. Noto Sans dient laut Schriftrichtlinie als Fallback für nicht unterstützte Schriftsysteme.
 
 [Übersicht](https://m3.material.io/styles/typography/overview) · [Schriftfamilien](https://m3.material.io/styles/typography/fonts) · [Typografieskala und Tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Anwendung der Typografie](https://m3.material.io/styles/typography/applying-type) · [Redaktionelle Typografie](https://m3.material.io/styles/typography/editorial-treatments)
+
+### Icons
+
+Befolge die [Icon-Richtlinien von Material Design 3](https://m3.material.io/styles/icons/overview). Verwende Icons aus der Sammlung Material Icons im [Icon-Katalog von Google Fonts](https://fonts.google.com/icons). Fehlt ein passendes Icon in der Sammlung, gestalte ein eigenes Icon nach denselben Richtlinien von Material Design 3.
