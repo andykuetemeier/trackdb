@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Accepted | 1.1 | 2026-12-01 | English (en), authoritative |
 
-Google Material Design 3 is the approved design standard (`DEC-0008`). The former IBM Plex typeface mandate (`DEC-0018`) is superseded. Typeface selection, detailed brand identity, and Material Design 3 component implementation remain open for specification and approval. [Official Material Design 3 reference](https://m3.material.io/) · [Decision register](../decisions/decision-register.md)
+Google Material Design 3 is the approved design standard (`DEC-0008`). The former IBM Plex typeface mandate (`DEC-0018`) is superseded. Detailed brand identity and Material Design 3 component implementation remain open for specification and approval. [Official Material Design 3 reference](https://m3.material.io/) · [Decision register](../decisions/decision-register.md)
 
 ## Communication and visual design
 
@@ -30,9 +30,9 @@ Use both the trackdb wordmark and a brand symbol from launch. Their final artwor
 
 ### Typography
 
-Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use the font guidance when evaluating typefaces and the editorial treatments for editorial content where applicable.
+Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use Material Design 3’s default typefaces for trackdb and apply its editorial treatments where applicable.
 
-Material Design 3 uses Roboto as the default in its type scale and lists Roboto Flex, Roboto Serif, and Roboto Mono as additional typefaces. Its font guidance also lists Noto Sans as a fallback for unsupported writing systems.
+Use Roboto for both the Brand and Plain typeface roles. Use the Noto Sans family appropriate to the writing system as a fallback when Roboto lacks coverage.
 
 [Overview](https://m3.material.io/styles/typography/overview) · [Fonts](https://m3.material.io/styles/typography/fonts) · [Type scale and tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Applying type](https://m3.material.io/styles/typography/applying-type) · [Editorial treatments](https://m3.material.io/styles/typography/editorial-treatments)
 
