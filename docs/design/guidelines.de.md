@@ -30,9 +30,9 @@ Verwende den Schriftzug trackdb und ein Bildzeichen von Anfang an. Die endgülti
 
 ### Typografie
 
-Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Verwende für trackdb die Standardschriften von Material Design 3 und berücksichtige die Hinweise zur redaktionellen Typografie, wo sie einschlägig sind.
+Wende die Typografierichtlinien von Material Design 3 auf die visuelle Gestaltung von trackdb an. Nutze die Typografieskala und ihre Tokens, um Schriftrollen konsistent anzuwenden und Informationen gut lesbar und schnell erfassbar zu machen. Verwende für trackdb die vier unten aufgeführten Schriftfamilien und berücksichtige die Hinweise zur redaktionellen Typografie, wo sie einschlägig sind.
 
-Verwende Roboto für beide Schriftrollen, Brand und Plain. Wenn Roboto ein Schriftsystem nicht abdeckt, verwende die passende Noto-Sans-Schrift als Ersatz.
+Die Schriftfamilien für trackdb sind Roboto, Roboto Flex, Roboto Serif und Roboto Mono. Roboto ist die Standardschrift der Typografieskala von Material Design 3. Die konkreten Einsatzbereiche der vier Schriftfamilien für trackdb sind noch zu definieren.
 
 [Übersicht](https://m3.material.io/styles/typography/overview) · [Schriftfamilien](https://m3.material.io/styles/typography/fonts) · [Typografieskala und Tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Anwendung der Typografie](https://m3.material.io/styles/typography/applying-type) · [Redaktionelle Typografie](https://m3.material.io/styles/typography/editorial-treatments)
 
