@@ -23,3 +23,9 @@ Follow the approved standard and applicable design specifications. Preserve and 
 - **Interaction.** [Gestures](https://m3.material.io/foundations/interaction/gestures) · [Inputs](https://m3.material.io/foundations/interaction/inputs) · [Selection](https://m3.material.io/foundations/interaction/selection) · [States](https://m3.material.io/foundations/interaction/states/overview)
 - **Layout.** [Layout overview](https://m3.material.io/foundations/layout/layout-overview/overview) · [Scaffold](https://m3.material.io/foundations/layout/scaffold/overview) · [Grids and spacing](https://m3.material.io/foundations/layout/grids-spacing/overview) · [Breakpoints](https://m3.material.io/foundations/layout/breakpoints/overview) · [Bidirectionality and RTL](https://m3.material.io/foundations/layout/bidirectionality-rtl) · [Canonical examples](https://m3.material.io/foundations/layout/canonical-examples/overview)
 - **Usability.** [Usability overview](https://m3.material.io/foundations/usability/overview)
+
+### Typography
+
+Apply the Material Design 3 typography guidelines to trackdb’s visual design. Use the type scale and its tokens to assign roles consistently and make information easy to read and scan. Use the font guidance when evaluating typefaces and the editorial treatments for editorial content where applicable.
+
+[Overview](https://m3.material.io/styles/typography/overview) · [Fonts](https://m3.material.io/styles/typography/fonts) · [Type scale and tokens](https://m3.material.io/styles/typography/type-scale-tokens) · [Applying type](https://m3.material.io/styles/typography/applying-type) · [Editorial treatments](https://m3.material.io/styles/typography/editorial-treatments)
