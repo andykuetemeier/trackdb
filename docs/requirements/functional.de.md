@@ -4,7 +4,7 @@
 
 | Status | Version | Zuletzt aktualisiert | Sprache |
 | --- | --- | --- | --- |
-| Angenommen | 2.0 | 2026-11-30 | Deutsch (de) |
+| Angenommen | 2.1 | 2026-12-02 | Deutsch (de) |
 
 Diese Spezifikation konsolidiert alle 233 funktionalen Anforderungen des freigegebenen Gesprächs „04 · Requirements“. Die 16 Funktionsbereiche wurden in §7.4–7.19 einzeln freigegeben, die acht Präzisierungen in §7.20 und die Konsolidierung in §7.21. Seitenangaben beziehen sich auf das Projektarchiv des Gesprächs. Die anschließende Bestätigung zur Umkreisliste wendet den Standardstatusfilter bereits beim Erstaufruf an.
 
@@ -4894,30 +4894,12 @@ Noch nicht freigegebene Funktionen dürfen nicht als bereits verfügbar dargeste
 
 **Beschreibung und funktionale Regeln**
 
-trackdb stellt die geltenden Lizenzbestimmungen öffentlich und verständlich dar.
+Veröffentliche verständliche Lizenzinformationen für jede Materialkategorie gemäß der [Lizenzrichtlinie](../product/licensing.de.md). Verlinke die jeweils anwendbaren vollständigen Lizenztexte. Weise CC BY-SA 4.0 für die zur Veröffentlichung freigegebenen Streckendaten, die Dokumentation und eigenständige redaktionelle Texte aus. Führe Lizenzhinweise Dritter gesondert auf.
 
-Die bereits freigegebene Lizenzierung bleibt unverändert:
-
-| Bestandteil | Lizenz |
-| --- | --- |
-| Anwendungsquellcode | GNU AGPL-3.0-only |
-| Rennstreckendatenbank | CC BY-NC-SA 4.0 |
-| Dokumentation | CC BY-NC-SA 4.0 |
-| Redaktionelle Inhalte | CC BY-NC-SA 4.0 |
-| Eigene Grafiken und Symbole | CC BY-NC-SA 4.0 |
-| Projektname | Alle Rechte vorbehalten |
-| Projektlogo | Alle Rechte vorbehalten |
-
-Die Lizenzinformationen enthalten Verweise auf die jeweiligen vollständigen Lizenztexte.
-
-Die unterschiedlichen Lizenzierungen müssen eindeutig voneinander abgegrenzt werden.
-
-Lizenzbestimmungen externer Komponenten und Dienste werden gesondert berücksichtigt.
-
-**Abnahmekriterium** Prüfe jede Kategorie und öffne ihre vollständigen Lizenztexte. Bedingungen Dritter sind, soweit zutreffend, separat ersichtlich.
+**Abnahmekriterium** Rufe die öffentlichen Lizenzinformationen ohne Anmeldung auf. Vergleiche jede Materialkategorie und ihre Bedingungen mit der Lizenzrichtlinie, öffne die anwendbaren vollständigen Lizenztexte und prüfe, ob Lizenzhinweise Dritter gesondert aufgeführt sind.
 
 **Abhängigkeiten** [FR-0176](#fr-0176)  
-**Zugehörige Entscheidungen** [DEC-0007](../decisions/decision-register.de.md#dec-0007)  
+**Zugehörige Entscheidungen** [DEC-0034](../decisions/decision-register.de.md#dec-0034)  
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
@@ -5559,24 +5541,12 @@ Die Einführung einer öffentlichen API erfordert eine gesonderte Freigabe.
 
 **Beschreibung und funktionale Regeln**
 
-trackdb soll perspektivisch den Export öffentlich zugänglicher Rennstreckendaten ermöglichen.
+Plane öffentliche Exporte in JSON, CSV und GeoJSON für veröffentlichte Streckendaten, deren Weitergabe gemäß der [Lizenzrichtlinie](../product/licensing.de.md) freigegeben ist. Gib Herkunft, die anwendbare Lizenz und Namensnennungshinweise sowie den Erstellungszeitpunkt an. Schließe nichtöffentliche Informationen aus. Die Einführung öffentlicher Exporte erfordert eine gesonderte Freigabe.
 
-| Format | Vorgeschlagene Unterstützung |
-| --- | --- |
-| JSON | Ja |
-| CSV | Ja |
-| GeoJSON | Ja |
-
-Exportierte Datenbestände müssen Informationen über ihre Herkunft, Lizenzierung und den Zeitpunkt ihrer Erstellung enthalten.
-
-Die Exportfunktion muss mit der freigegebenen Lizenzierung der Rennstreckendatenbank unter CC BY-NC-SA 4.0 vereinbar sein.
-
-Die Einführung öffentlicher Datenexporte erfordert eine gesonderte Freigabe.
-
-**Abnahmekriterium** Erzeuge nach gesonderter Exportfreigabe alle drei Formate und prüfe Herkunft, Lizenz, Zeitpunkt und fehlende nicht öffentliche Daten.
+**Abnahmekriterium** Erzeuge nach gesonderter Exportfreigabe alle drei Formate mit Testdaten, die für den Export freigegebene Datensätze, Datensätze ohne die erforderliche Rechtefreigabe und nichtöffentliche Informationen enthalten. Prüfe, dass nur exportfähige öffentliche Daten enthalten sind und dass jeder Export Herkunft, die anwendbare Lizenz und Namensnennungshinweise sowie seinen Erstellungszeitpunkt ausweist.
 
 **Abhängigkeiten** [FR-0140](#fr-0140), [FR-0174](#fr-0174), [FR-0192](#fr-0192)  
-**Zugehörige Entscheidungen** [DEC-0007](../decisions/decision-register.de.md#dec-0007), [DEC-0031](../decisions/decision-register.de.md#dec-0031)  
+**Zugehörige Entscheidungen** [DEC-0034](../decisions/decision-register.de.md#dec-0034), [DEC-0031](../decisions/decision-register.de.md#dec-0031)  
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
