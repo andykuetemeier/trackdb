@@ -2156,9 +2156,9 @@ Allow moderators to claim, assign, reassign and release tasks. Show current assi
 
 **Description and functional rules**
 
-Review a new submission for completeness, plausibility, location, classification, operator and contact, possible duplicates and compliance with content guidelines. Approve, reject or request changes. Approval publishes and grants initial rights per FR-0071 and FR-0072.
+Review a new submission for completeness, plausibility, location, classification, operator and contact, possible duplicates and compliance with content guidelines. Apply FR-0169 before approving, including to submissions from imports. Reject a track that is confirmed to be private or temporary. Approve, reject or request changes. Approval publishes and grants initial rights per FR-0071 and FR-0072.
 
-**Acceptance criterion** Review a fixture showing each evidence area. Exercise all three decisions and verify initial publication and rights only after approval.
+**Acceptance criterion** Review a fixture showing each evidence area. Exercise all three decisions and verify initial publication and rights only after approval. Verify that a members-only club track and a temporary event track cannot be published, and that temporary closure alone does not disqualify an otherwise eligible permanent track.
 
 **Dependencies** [FR-0065](#fr-0065), [FR-0066](#fr-0066), [FR-0071](#fr-0071), [FR-0072](#fr-0072), [FR-0113](#fr-0113), [FR-0119](#fr-0119), [FR-0126](#fr-0126), [FR-0169](#fr-0169)  
 **Related decisions** —  
@@ -3122,9 +3122,9 @@ Provide a public reference for type, environment, surface, scale, power source a
 
 **Description and functional rules**
 
-Publish contribution guidance covering eligible tracks, required fields, quality, verification and permissible sources, duplicate avoidance, changes, reports and ownership requests. Reflect licensing and privacy boundaries.
+Publish contribution guidance covering eligible tracks, required fields, quality, verification and permissible sources, duplicate avoidance, changes, reports and ownership requests. Reflect licensing and privacy boundaries. Private club tracks restricted to members or invited guests and temporary tracks, including temporary event layouts, are ineligible. A permanently established track with guest access by prior arrangement is eligible under this rule. Temporary closure of an otherwise eligible track follows FR-0025 and FR-0034.
 
-**Acceptance criterion** Read the public guide as a new contributor and locate every listed workflow and its data sourcing, licensing and privacy constraints.
+**Acceptance criterion** Read the public guide as a new contributor and locate every listed workflow and its data sourcing, licensing and privacy constraints. Verify the guidance distinguishes member-only and temporary tracks from permanently established tracks that admit guests by arrangement and otherwise eligible tracks that are temporarily closed.
 
 **Dependencies** [FR-0063](#fr-0063), [FR-0066](#fr-0066), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101), [FR-0166](#fr-0166), [FR-0174](#fr-0174)  
 **Related decisions** —  
