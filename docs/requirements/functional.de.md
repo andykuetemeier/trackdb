@@ -3134,7 +3134,7 @@ Betreiberund Kontaktinformationen.
 
 Potenzielle Duplikate.
 
-Einhaltung der Inhaltsrichtlinien.
+Einhaltung der Inhaltsrichtlinien und der Aufnahmekriterien aus FR-0169, auch bei importierten Einreichungen. Steht fest, dass eine Strecke privat oder temporär ist, lehnt die Moderation die Einreichung ab.
 
 Folgende Entscheidungen stehen zur Verfügung:
 
@@ -3146,7 +3146,7 @@ Folgende Entscheidungen stehen zur Verfügung:
 
 Die Veröffentlichung erfolgt entsprechend FR-0071 und FR-0072.
 
-**Abnahmekriterium** Prüfe einen Vorgang samt aller Prüffelder. Teste drei Entscheidungen und prüfe Erstveröffentlichung und Rechte erst nach Freigabe.
+**Abnahmekriterium** Prüfe einen Vorgang samt aller Prüffelder. Teste alle drei Entscheidungen und prüfe Erstveröffentlichung und Rechte erst nach Freigabe. Prüfe, dass weder eine reine Mitgliederstrecke noch eine temporäre Veranstaltungsstrecke veröffentlicht werden kann und dass eine vorübergehende Schließung allein eine ansonsten zulässige dauerhafte Strecke nicht von der Aufnahme ausschließt.
 
 **Abhängigkeiten** [FR-0065](#fr-0065), [FR-0066](#fr-0066), [FR-0071](#fr-0071), [FR-0072](#fr-0072), [FR-0113](#fr-0113), [FR-0119](#fr-0119), [FR-0126](#fr-0126), [FR-0169](#fr-0169)  
 **Zugehörige Entscheidungen** —  
@@ -4714,7 +4714,7 @@ trackdb veröffentlicht Richtlinien für die gemeinschaftliche Pflege des Rennst
 
 Diese erläutern insbesondere:
 
-Welche Rennstrecken aufgenommen werden können.
+Welche Rennstrecken aufgenommen werden können. Private Clubstrecken mit Zugang ausschließlich für Mitglieder oder persönlich eingeladene Personen sowie temporär eingerichtete Strecken, etwa für einzelne Veranstaltungen, werden nicht aufgenommen. Eine dauerhaft angelegte Strecke, auf der Gäste nach Absprache fahren dürfen, kann nach dieser Regel aufgenommen werden. Für vorübergehend geschlossene, ansonsten zulässige Strecken gelten FR-0025 und FR-0034.
 
 Welche Informationen erforderlich sind.
 
@@ -4732,7 +4732,7 @@ Wie Bearbeitungsrechte beantragt werden können.
 
 Die Richtlinien berücksichtigen die geltenden Lizenzbestimmungen und den Schutz personenbezogener Informationen.
 
-**Abnahmekriterium** Rufe die öffentlichen Richtlinien als neue beitragende Person auf und finde alle genannten Abläufe samt Vorgaben zu Quellen, Lizenzierung und Datenschutz.
+**Abnahmekriterium** Rufe die öffentlichen Richtlinien als neue beitragende Person auf und finde alle genannten Abläufe samt Vorgaben zu Quellen, Lizenzierung und Datenschutz. Prüfe, dass die Richtlinien private und temporäre Strecken von dauerhaft angelegten Strecken mit Gastzugang nach Absprache und von vorübergehend geschlossenen, ansonsten zulässigen Strecken unterscheiden.
 
 **Abhängigkeiten** [FR-0063](#fr-0063), [FR-0066](#fr-0066), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101), [FR-0166](#fr-0166), [FR-0174](#fr-0174)  
 **Zugehörige Entscheidungen** —  
