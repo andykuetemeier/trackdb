@@ -284,9 +284,9 @@ Sort directory entries ascending by country, postal code, city and track name, i
 
 **Description and functional rules**
 
-Each track has its own directory entry showing all public track information directly, including name, location, classification, operator and contact information when supplied. Opening the directory loads a geographic subset.
+Each track has its own directory entry showing all public track information directly, including name, location, classification, operator and contact information when supplied. An optional guest access field records one of “No advance booking”, “By arrangement” or “During designated guest sessions”. Show “Unknown” when no value has been recorded. Show guest access independently of the operating status. Opening the directory loads a geographic subset.
 
-**Acceptance criterion** From the directory, read every public field of a complete fixture without navigating to a separate detail page. Verify internal metadata is absent.
+**Acceptance criterion** From the directory, read every public field of a complete fixture without navigating to a separate detail page. Verify internal metadata is absent. Check in both released languages that the directory and map display all three guest access values and the missing-value state independently of the operating status.
 
 **Dependencies** [FR-0018](#fr-0018), [FR-0020](#fr-0020), [FR-0021](#fr-0021), [FR-0022](#fr-0022), [FR-0023](#fr-0023), [FR-0024](#fr-0024), [FR-0026](#fr-0026), [FR-0027](#fr-0027)  
 **Related decisions** [DEC-0024](../decisions/decision-register.md#dec-0024)  
@@ -504,9 +504,9 @@ Track operation has three statuses: Active, Temporarily Closed and Permanently C
 
 **Description and functional rules**
 
-Manage creation and update timestamps, submitting user, track owners and publication status internally. Only the last update timestamp among these fields is public.
+Manage creation and update timestamps, submitting user, track owners and publication status internally. Only the last update timestamp among these fields is public. Display a separate optional date when moderation last confirmed the operating status and guest access conditions based on documented evidence. If no such confirmation exists, display “Not yet confirmed”. Ordinary edits do not advance the confirmation date.
 
-**Acceptance criterion** Inspect the same published record as a guest and an authorized user. The guest sees the update time without internal references, creation time or publication status.
+**Acceptance criterion** Inspect the same published record as a guest and an authorized user. The guest sees the update time without internal references, creation time or publication status. Verify that an unconfirmed track displays “Not yet confirmed”, a moderation confirmation based on evidence sets the date, and an unrelated edit changes only the update timestamp.
 
 **Dependencies** [FR-0020](#fr-0020), [FR-0061](#fr-0061)  
 **Related decisions** —  
@@ -3122,9 +3122,9 @@ Provide a public reference for type, environment, surface, scale, power source a
 
 **Description and functional rules**
 
-Publish contribution guidance covering eligible tracks, required fields, quality, verification and permissible sources, duplicate avoidance, changes, reports and ownership requests. Reflect licensing and privacy boundaries. Private club tracks restricted to members or invited guests and temporary tracks, including temporary event layouts, are ineligible. A permanently established track with guest access by prior arrangement is eligible under this rule. Temporary closure of an otherwise eligible track follows FR-0025 and FR-0034.
+Publish contribution guidance covering eligible tracks, required fields, quality, verification and permissible sources, duplicate avoidance, changes, reports and ownership requests. Reflect licensing and privacy boundaries. Private club tracks restricted to members or invited guests and temporary tracks, including temporary event layouts, are ineligible. A permanently established track that admits guests by prior arrangement can qualify even without regular operating hours or published guest sessions. Temporary closure of an otherwise eligible track follows FR-0025 and FR-0034.
 
-**Acceptance criterion** Read the public guide as a new contributor and locate every listed workflow and its data sourcing, licensing and privacy constraints. Verify the guidance distinguishes member-only and temporary tracks from permanently established tracks that admit guests by arrangement and otherwise eligible tracks that are temporarily closed.
+**Acceptance criterion** Read the public guide as a new contributor and locate every listed workflow and its data sourcing, licensing and privacy constraints. Verify the guidance distinguishes member-only and temporary tracks from permanently established tracks that admit guests by arrangement even without regular operating hours and otherwise eligible tracks that are temporarily closed.
 
 **Dependencies** [FR-0063](#fr-0063), [FR-0066](#fr-0066), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101), [FR-0166](#fr-0166), [FR-0174](#fr-0174)  
 **Related decisions** —  
@@ -4291,8 +4291,12 @@ Reuse trackdb as authoritative directory independently of the chosen app archite
 **Related issues** —  
 **Implementation status** Current status unverified.
 
+## Approved priority for the next directory increment
+
+Complete the directory contribution and maintenance workflow first. Use shared help with contextual guidance (FR-0166–FR-0171), simple work lists with separate role-based access, and shared forms and status handling for new track submissions and edits (FR-0063–FR-0083). Prioritize actionable counts for pending work (FR-0129 and FR-0145). Defer dedicated help search (FR-0172), detailed statistics, and an administration interface for recurring imports (FR-0141) until there is an operational need. Other release priorities remain open.
+
 ## Decisions reserved for later specification
 
-The approved functions leave the final data model, frontend and backend architecture, geographic queries and full-text search, authentication and MFA mechanisms, organizational permissions, privacy and retention, map-provider selection, localization and notification infrastructure, product architecture of the social network, specific integrations, delivery and release priorities and operating model open. Official race registration and social moderation need separate specifications. External provider research evaluates API availability and documentation, data access, authentication, terms and licensing, privacy, costs and limits, reliability, maintenance, dependency and product value.
+The approved functions leave the final data model, frontend and backend architecture, geographic queries and full-text search, authentication and MFA mechanisms, organizational permissions, privacy and retention, map-provider selection, localization and notification infrastructure, product architecture of the social network, specific integrations, other delivery and release priorities and operating model open. Official race registration and social moderation need separate specifications. External provider research evaluates API availability and documentation, data access, authentication, terms and licensing, privacy, costs and limits, reliability, maintenance, dependency and product value.
 
 Track photos, opening hours and usage fees are deferred. Deferred social features include friendships, following, activity feeds, posts, comments, reactions, direct messages, group chats, forums, vehicle profiles, setup data, racing statistics, championship standings, integrated timing, official race registration, payments and marketplaces.
