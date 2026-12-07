@@ -349,9 +349,9 @@ Die Rennstrecken werden innerhalb des Verzeichnisses nach folgenden Kriterien au
 
 **Beschreibung und funktionale Regeln**
 
-Jede Strecke erhält einen eigenständigen Eintrag. Alle öffentlichen Angaben, insbesondere Name, Standort, Streckeneigenschaften, Betrieb und vorhandene Kontaktinformationen, sind direkt im Verzeichnis einsehbar. Beim Aufruf wird nur der geografische Ausschnitt geladen.
+Jede Strecke erhält einen eigenständigen Eintrag. Alle öffentlichen Angaben, insbesondere Name, Standort, Streckeneigenschaften, Betrieb und vorhandene Kontaktinformationen, sind direkt im Verzeichnis einsehbar. Ein optionales Auswahlfeld für den Gastzugang erfasst „Ohne Voranmeldung“, „Nach Absprache“ oder „Nur zu Gastfahrterminen“. Fehlt die Angabe, erscheint „Unbekannt“. Zeige den Gastzugang unabhängig vom Betriebsstatus an. Beim Aufruf wird nur der geografische Ausschnitt geladen.
 
-**Abnahmekriterium** Lies alle öffentlichen Felder eines vollständigen Beispieldatensatzes direkt im Verzeichnis. Interne Metadaten erscheinen dort nicht.
+**Abnahmekriterium** Lies alle öffentlichen Felder eines vollständigen Beispieldatensatzes direkt im Verzeichnis. Interne Metadaten erscheinen dort nicht. Prüfe in beiden veröffentlichten Sprachen alle drei Werte für den Gastzugang und die Anzeige bei fehlender Angabe in Verzeichnis und Karte, jeweils unabhängig vom Betriebsstatus.
 
 **Abhängigkeiten** [FR-0018](#fr-0018), [FR-0020](#fr-0020), [FR-0021](#fr-0021), [FR-0022](#fr-0022), [FR-0023](#fr-0023), [FR-0024](#fr-0024), [FR-0026](#fr-0026), [FR-0027](#fr-0027)  
 **Zugehörige Entscheidungen** [DEC-0024](../decisions/decision-register.de.md#dec-0024)  
@@ -612,7 +612,9 @@ trackdb verwaltet ergänzend interne Informationen über die Rennstreckendatens�
 | Streckenverantwortliche | Track Owners | Nein |
 | Veröffentlichungsstatus | Publication Status | Nein |
 
-**Abnahmekriterium** Prüfe denselben Datensatz öffentlich und berechtigt. Gäste sehen die letzte Aktualisierung ohne interne Referenzen, Erstellungszeit oder Veröffentlichungsstatus.
+Zeige zusätzlich ein separates, optionales Datum der letzten belegten Bestätigung des Betriebsstatus und der Gastzugangsbedingungen durch die Moderation. Liegt keine solche Bestätigung vor, erscheint „Noch nicht bestätigt“. Gewöhnliche Bearbeitungen setzen das Bestätigungsdatum nicht fort.
+
+**Abnahmekriterium** Prüfe denselben Datensatz öffentlich und berechtigt. Gäste sehen die letzte Aktualisierung ohne interne Referenzen, Erstellungszeit oder Veröffentlichungsstatus. Prüfe, dass bei einer unbestätigten Strecke „Noch nicht bestätigt“ erscheint, eine belegte Bestätigung durch die Moderation das Datum setzt und eine sachfremde Bearbeitung nur den Aktualisierungszeitpunkt ändert.
 
 **Abhängigkeiten** [FR-0020](#fr-0020), [FR-0061](#fr-0061)  
 **Zugehörige Entscheidungen** —  
@@ -3134,7 +3136,7 @@ Betreiberund Kontaktinformationen.
 
 Potenzielle Duplikate.
 
-Einhaltung der Inhaltsrichtlinien.
+Einhaltung der Inhaltsrichtlinien und der Aufnahmekriterien aus FR-0169, auch bei importierten Einreichungen. Steht fest, dass eine Strecke privat oder temporär ist, lehnt die Moderation die Einreichung ab.
 
 Folgende Entscheidungen stehen zur Verfügung:
 
@@ -3146,7 +3148,7 @@ Folgende Entscheidungen stehen zur Verfügung:
 
 Die Veröffentlichung erfolgt entsprechend FR-0071 und FR-0072.
 
-**Abnahmekriterium** Prüfe einen Vorgang samt aller Prüffelder. Teste drei Entscheidungen und prüfe Erstveröffentlichung und Rechte erst nach Freigabe.
+**Abnahmekriterium** Prüfe einen Vorgang samt aller Prüffelder. Teste alle drei Entscheidungen und prüfe Erstveröffentlichung und Rechte erst nach Freigabe. Prüfe, dass weder eine reine Mitgliederstrecke noch eine temporäre Veranstaltungsstrecke veröffentlicht werden kann und dass eine vorübergehende Schließung allein eine ansonsten zulässige dauerhafte Strecke nicht von der Aufnahme ausschließt.
 
 **Abhängigkeiten** [FR-0065](#fr-0065), [FR-0066](#fr-0066), [FR-0071](#fr-0071), [FR-0072](#fr-0072), [FR-0113](#fr-0113), [FR-0119](#fr-0119), [FR-0126](#fr-0126), [FR-0169](#fr-0169)  
 **Zugehörige Entscheidungen** —  
@@ -4714,7 +4716,7 @@ trackdb veröffentlicht Richtlinien für die gemeinschaftliche Pflege des Rennst
 
 Diese erläutern insbesondere:
 
-Welche Rennstrecken aufgenommen werden können.
+Welche Rennstrecken aufgenommen werden können. Private Clubstrecken mit Zugang ausschließlich für Mitglieder oder persönlich eingeladene Personen sowie temporär eingerichtete Strecken, etwa für einzelne Veranstaltungen, werden nicht aufgenommen. Eine dauerhaft angelegte Strecke, auf der Gäste nach Absprache fahren dürfen, kann auch ohne regelmäßige Betriebszeiten oder veröffentlichte Gastfahrtermine aufgenommen werden. Für vorübergehend geschlossene, ansonsten zulässige Strecken gelten FR-0025 und FR-0034.
 
 Welche Informationen erforderlich sind.
 
@@ -4732,7 +4734,7 @@ Wie Bearbeitungsrechte beantragt werden können.
 
 Die Richtlinien berücksichtigen die geltenden Lizenzbestimmungen und den Schutz personenbezogener Informationen.
 
-**Abnahmekriterium** Rufe die öffentlichen Richtlinien als neue beitragende Person auf und finde alle genannten Abläufe samt Vorgaben zu Quellen, Lizenzierung und Datenschutz.
+**Abnahmekriterium** Rufe die öffentlichen Richtlinien als neue beitragende Person auf und finde alle genannten Abläufe samt Vorgaben zu Quellen, Lizenzierung und Datenschutz. Prüfe, dass die Richtlinien private und temporäre Strecken von dauerhaft angelegten Strecken mit Gastzugang nach Absprache auch ohne regelmäßige Betriebszeiten und von vorübergehend geschlossenen, ansonsten zulässigen Strecken unterscheiden.
 
 **Abhängigkeiten** [FR-0063](#fr-0063), [FR-0066](#fr-0066), [FR-0075](#fr-0075), [FR-0088](#fr-0088), [FR-0101](#fr-0101), [FR-0166](#fr-0166), [FR-0174](#fr-0174)  
 **Zugehörige Entscheidungen** —  
@@ -6632,8 +6634,12 @@ trackdb bleibt die maßgebliche Quelle für Rennstreckeninformationen.
 **Zugehörige Issues** —  
 **Implementierungsstand** Aktueller Stand nicht verifiziert.
 
+## Freigegebene Priorität für den nächsten Ausbau des Verzeichnisses
+
+Vervollständige zuerst den Ablauf zur gemeinschaftlichen Pflege des Streckenverzeichnisses. Verwende eine gemeinsame Hilfe mit Hinweisen im jeweiligen Kontext (FR-0166–FR-0171), einfache Arbeitslisten mit getrennten rollenbezogenen Zugriffsrechten und gemeinsame Formulare und Statusanzeigen für neue Strecken und Änderungen (FR-0063–FR-0083). Ziehe Kennzahlen zu offenen Aufgaben vor (FR-0129 und FR-0145). Stelle eine eigene Hilfesuche (FR-0172), detaillierte Statistiken und eine Verwaltungsoberfläche für wiederkehrende Datenimporte (FR-0141) bis zum konkreten Bedarf zurück. Weitere Releaseprioritäten bleiben offen.
+
 ## Entscheidungen für spätere Spezifikationen
 
-Offen bleiben das endgültige Datenmodell, Frontend- und Backend-Architektur, geografische Abfragen und Volltextsuche, Authentifizierungs- und MFA-Verfahren, organisationsbezogene Rechte, Datenschutz und Aufbewahrung, Auswahl des Kartendienstes, Lokalisierungs- und Benachrichtigungsinfrastruktur, Produktarchitektur des sozialen Netzwerks, konkrete Integrationen, Entwicklungs- und Releaseprioritäten sowie das Betriebsmodell. Verbindliche Rennanmeldung und soziale Moderation benötigen eigene Spezifikationen. Bei externen Anbietern werden Schnittstelle und Dokumentation, Zugang zu Daten, Authentifizierung, Bedingungen und Lizenzen, Datenschutz, Kosten und Grenzen, Stabilität, Wartung, Anbieterabhängigkeit und Produktnutzen bewertet.
+Offen bleiben das endgültige Datenmodell, Frontend- und Backend-Architektur, geografische Abfragen und Volltextsuche, Authentifizierungs- und MFA-Verfahren, organisationsbezogene Rechte, Datenschutz und Aufbewahrung, Auswahl des Kartendienstes, Lokalisierungs- und Benachrichtigungsinfrastruktur, Produktarchitektur des sozialen Netzwerks, konkrete Integrationen, weitere Entwicklungs- und Releaseprioritäten sowie das Betriebsmodell. Verbindliche Rennanmeldung und soziale Moderation benötigen eigene Spezifikationen. Bei externen Anbietern werden Schnittstelle und Dokumentation, Zugang zu Daten, Authentifizierung, Bedingungen und Lizenzen, Datenschutz, Kosten und Grenzen, Stabilität, Wartung, Anbieterabhängigkeit und Produktnutzen bewertet.
 
 Streckenbilder, Öffnungszeiten und Nutzungsgebühren sind zurückgestellt. Zu den zurückgestellten sozialen Funktionen gehören Freundschaften, Folgen, Aktivitätsfeed, Beiträge, Kommentare, Reaktionen, private Nachrichten, Gruppenchats, Foren, Fahrzeugprofile, Setup-Datenbank, Rennstatistiken, Meisterschaftswertungen, integrierte Zeitnahme, verbindliche Rennanmeldung, Zahlungsabwicklung und Marktplatz.
